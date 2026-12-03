@@ -2122,8 +2122,19 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-11-28"
+  },
+  {
+   "id": "req-194",
+   "category": "projector",
+   "brand": "Villiy",
+   "model": "Full HD (box text, not a model)",
+   "region": "",
+   "notes": "Russian sign-off (Отправлено с iPhone), so a Russian reply. App 2.4.1, iOS 18.7.8. No region. \"Full HD\" is box text, not a model. The sender's address is not recorded.\n\nWHAT IT IS: VILLIY is a projector brand sold on Kaspi.kz (and on Ozon and Yandex Market): P30 / P-30 PRO, Aura, Aura Air. Its own P-30 PRO listing shows the HY300 body with the Villiy name on it, the HY300 launcher, Android 11, and the HY300 remote with Source, Cast and Mouse keys, which magcubic-hy320-01 and magcubic-hy300-01 hold (NEC 00/FF). So Villiy is a projector row aliased to Magcubic, as Smoon and BOSEN are: picking it loads the HY300 sets and recommends Android TV (ADB) over Wi-Fi, as Magcubic does.\n\nNOT COVERED: the Aura and Aura Air are a different box design on Android 14, with IR windows front and back. No capture or key table for them turned up (Flipper-IRDB, irdb, irext, GitHub, the web), so the HY300 sets may not fit them, and an Android 14 unit may only take paired wireless debugging, which the app does not speak. The reply asks which model it is and for a photo of the remote.\n\nUNVERIFIED: which Villiy the customer has; nothing was sent to one.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-03"
   }
  ],
- "totalCount": 193,
- "updatedAt": "2026-11-27T16:23:10Z"
+ "totalCount": 194,
+ "updatedAt": "2026-12-03T04:47:06Z"
 }
