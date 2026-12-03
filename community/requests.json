@@ -2133,8 +2133,30 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-12-03"
+  },
+  {
+   "id": "req-195",
+   "category": "airConditioner",
+   "brand": "Toshiba",
+   "model": "RAS-1052KS-V",
+   "region": "",
+   "notes": "Vietnamese sign-off (Được gửi từ iPhone của tôi), so a Vietnamese reply. App 2.4.1, iOS 18.1.1. No region. The brand was typed \"Tosiba\". The sender's address is not recorded.\n\nNO SUCH MODEL: RAS-1052KS-V turns up nowhere (the web, Toshiba Vietnam's pages, GitHub, Flipper-IRDB), so the label was probably misread; the reply asks for the indoor unit's label and the code on the remote if the sets below fail.\n\nNOTHING TO ADD: Toshiba's own remotes (WH-TA, WC-L, WH-UB) send the F2 0D frame, and six full SmartIR sets carry it (smartir-1260, 1261, 1263, 1264, 1265, 7260; up to 281 states each). Cool 24 decodes to F2 0D 03 FC 01 70 01 00 70 in four of them, and the brand pick loads smartir-1260. Toshiba units made by Midea come with an RG remote: Flipper's Toshiba_RG57H4 is Midea's 48-bit A1 frame, so the reply sends an RG remote to Midea's RG-series set (midea-ac-01). Added \"Tosiba\" to Toshiba's search terms. Not tried on the customer's unit.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-04"
+  },
+  {
+   "id": "req-196",
+   "category": "airConditioner",
+   "brand": "LG",
+   "model": "R410A",
+   "region": "Indonesia",
+   "notes": "Indonesian sign-off (Dikirim dari iPhone saya), region Indonesia, so an Indonesian reply. App 2.4.1, iOS 26.3.1. The sender's address is not recorded.\n\nNOT A MODEL: R410A is the refrigerant on the unit's label, so this is any LG split of the R410A years. The search (the web, LG parts listings, GitHub) found nothing that ties a model or remote to it; LG's remotes, AKB and the older 6711A alike, send the 28-bit frame with the 0x88 signature, in one of two timings.\n\nNOTHING TO ADD: lg-ac-01 (LG2 timing, most AKB remotes), lg-ac-02 (LG timing, 6711A and older remotes) and lg-ac-03 (Dual Inverter, AKB74955603) cover both timings, and the brand pick loads lg-ac-01. The reply names the other two in turn and asks for the indoor unit's label and the remote's code if none works. Not tried on the customer's unit.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-04"
   }
  ],
- "totalCount": 194,
- "updatedAt": "2026-12-03T04:47:06Z"
+ "totalCount": 196,
+ "updatedAt": "2026-12-03T20:49:51Z"
 }
