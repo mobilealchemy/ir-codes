@@ -2166,8 +2166,19 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-12-07"
+  },
+  {
+   "id": "req-198",
+   "category": "airConditioner",
+   "brand": "Mitsubishi",
+   "model": "2hp",
+   "region": "Tiền Giang, Vietnam",
+   "notes": "Vietnamese sign-off (Được gửi từ iPhone của tôi), region Tiền Giang, so a Vietnamese reply. App 2.5, iOS 26.6.2. The brand was typed \"Mitshubishi\"; \"2hp\" is the capacity (about 18,000 BTU), not a model. The sender's address is not recorded.\n\nNOTHING TO ADD: Vietnam's current 2 HP lines are Mitsubishi Electric (MS-JS50VF, MSY-JW50VF, MSY-JY50VF, MSY-GR50VF) and Mitsubishi Heavy (SRK18CS-S5, SRK18YT-S5, SRK18YXS-W5). Both makers are covered: mitsubishi-ac-01 (144-bit, brand Mitsubishi) and mitsubishi-ac-02 (RKX502A + RLA502A, brand Mitsubishi Heavy), plus SmartIR sets including smartir-1134 (MG-GN18VF, MS-GN18VF, a Vietnam-market 18,000 BTU line). No capture of these exact remotes was found (web, Vietnamese retailer listings); GitHub search was not run (no gh on this Mac). The reply asks which maker the label shows (MS-/MSY-/MSZ- or SRK), sends the customer to type \"Mitsu\" in the brand search, and Browse for the other sets. Added \"Mitshubishi\" and \"Mitubishi\" (req-136) to the search terms of Mitsubishi and Mitsubishi Heavy, since BrandSearch has no typo tolerance.\n\nUNVERIFIED: nothing has been sent to a Mitsubishi unit.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-07"
   }
  ],
- "totalCount": 197,
- "updatedAt": "2026-12-07T02:53:04Z"
+ "totalCount": 198,
+ "updatedAt": "2026-12-07T10:17:32Z"
 }
