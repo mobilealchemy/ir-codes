@@ -2155,8 +2155,19 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-12-04"
+  },
+  {
+   "id": "req-197",
+   "category": "projector",
+   "brand": "PROJECTOR",
+   "model": "HY260Pro",
+   "region": null,
+   "notes": "Spanish sign-off (Enviado desde mi iPhone), the same in Spain and Latin America, and no region line: a neutral Spanish reply (usted) that names the + button. App 2.5, iOS 26.6. Brand \"PROJECTOR\" is the box text; the model is the HY260 Pro. The sender's address is not recorded.\n\nWHAT IT IS. READ: the HY260 Pro is a 1080p Android 11 mini projector sold under many names (Magcubic, Salange, Woopker, Andubest, Aquota, Riff, WellSonic: projector-database.com, Newegg, ManoMano listings). It is the Magcubic HY310 under another name: probonopd/china-android-tv-deshittify read units sold as the HY310 and their vendor channel is HY260Pro (persist.sys.Channel=HY260Pro_SpectraOS_cyh on an Allwinner H713 unit on Android 11, HY260Pro_p1_en_MagcubicOS on an H726 unit on Android 14), and well0nez/allwinner-h713-linux's HY310 board is silkscreened HY260_QZ713_V3.1. Newegg's listing gives it a Bluetooth voice remote; the HY310's remote is Bluetooth with an infrared side on NEC 02/FD (well0nez, all keys measured over IR on an HY310).\n\nCODES: nothing new needed. magcubic-hy300-03 (\"HY300 Pro G-EU / HY310 (remote 3)\", NEC 02/FD, added for req-173 from the vendor's customer_ir_fd02.kl) is that remote's infrared side. The H713 firmware also takes the HY300's remote (customer_ir_ff00.kl, first in the stock wake list), so magcubic-hy320-01, which the Magcubic brand pick loads, probably answers too. INFERRED for the customer's unit, which may be the H726 / Android 14 build. Searched, nothing more: Flipper-IRDB tree, probonopd/irdb tree, irext (collect_remote, remote_index), SmartIR, gh code and issue search for HY260, HY260Pro and \"HY260 Pro\".\n\nCHANGED (cloud): HY260, HY-260 and HY 260 added to the Magcubic row's searchTerms, so typing the model in Add Device's brand search finds Magcubic, which recommends Android TV (ADB) over Wi-Fi and loads the HY300 set. No pack changed.\n\nREPLY (es): Wi-Fi first through Android TV (ADB), untried on this unit and possibly refused by an Android 14 build; with an IR blaster, Magcubic's set, then remote 3 from the code database if Power does nothing. Asks for a photo of the remote if neither works.\n\nUNVERIFIED: nothing has been sent to an HY260 Pro.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-07"
   }
  ],
- "totalCount": 196,
- "updatedAt": "2026-12-03T20:49:51Z"
+ "totalCount": 197,
+ "updatedAt": "2026-12-07T02:53:04Z"
 }
