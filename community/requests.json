@@ -2199,8 +2199,19 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-12-11"
+  },
+  {
+   "id": "req-201",
+   "category": "audioReceiver",
+   "brand": "LG",
+   "model": "CM4360",
+   "region": null,
+   "notes": "Spanish sign-off (Enviado desde mi iPhone), no region line: a neutral Spanish reply (usted). App 2.5, iOS 18.7.11. The sender's address is not recorded.\n\nWHAT IT IS. READ: the CM4360 is LG's 230 W Hi-Fi Entertainment System with Bluetooth (CD, USB, FM), sold in the Americas and Australia (lg.com/ca_en, B&H, an LG Australia spec sheet). Replacement-remote listings give COV34618201 and COV30748165 for it; LG's parts site lists none.\n\nCODES. READ: Flipper-IRDB CD_Players/LG/LG.ir, an LG mini hi-fi remote with CD, USB REC, Clock, Alarm and RDS keys, Samsung32 at address 0x10, which req-085 found to be the mini hi-fi line's (XBOOM captures; soundbars and home theaters are 0x2C). Its raw keys decode as Repeat 4E, Sound Effect 40, RDS/SET 60, USB REC 15. INFERRED: that the CM4360 uses it (no capture names a CM model or COV remote), and that the capture's 04 \"Skip\" and 07 \"Play / Pause\" are swapped labels, since every other LG audio table has 04 Play and 07 Next. Searched, nothing more: GitHub code and issues for CM4360, COV34618201, COV30748165 and AKB73655747; Flipper-IRDB; irdb (its LG audio tables are 0x2C); irext; our packs (lg-hifi-01 at 0x10 with 8 keys, lg-hts-01 at 0x2C).\n\nCHANGED (cloud): new lg-hifi-02, \"Mini Hi-Fi with CD and USB (e.g. CM4360)\", 11 keys at 0x10, only keys the audio remote draws (gen_lg_hifi_cm_pack.py). The LG brand pick for audio still loads lg-hts-01 (0x2C, the fullest), so the reply sends the customer to this set through the code database.\n\nREPLY (es): IR bridge needed; Receptor de audio / AV, brand LG, then Explorar toda la base de códigos > Nuestra nube > LG > this set, Probar encendido; lg-hifi-01 next; asks for the code on the remote if neither works.\n\nUNVERIFIED: nothing has been sent to a CM4360.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-14"
   }
  ],
- "totalCount": 200,
- "updatedAt": "2026-12-11T04:19:55Z"
+ "totalCount": 201,
+ "updatedAt": "2026-12-13T20:57:12Z"
 }
