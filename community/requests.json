@@ -2210,8 +2210,19 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-12-14"
+  },
+  {
+   "id": "req-202",
+   "category": "audioReceiver",
+   "brand": "Onn",
+   "model": "36 inch 2.1 soundbar",
+   "region": "United States",
+   "notes": "English: no sign-off, region United States. App 2.5, iOS 27.2.1. The sender's address is not recorded.\n\nWHAT IT IS. READ: onn (Walmart) has sold several 36\" 2.1 soundbars (100024204, 100023515, 100043851) with different remotes. 100043851's product guide has a cycling Source key and Movie, Talk and Music modes; an Amtone replacement remote sold for 100020788, 100024204, 100024201, 100019624 and 100008045 has Bluetooth, Optical and AUX keys, Music, Games and Video modes and track keys (manuals.plus). Which one the customer has is unknown.\n\nCODES: the only onn soundbar capture is Flipper-IRDB's \"Onn sound bar and subwoofer\" (NEC extended 0x2283, 14 keys with discrete HDMI, Optical, AUX and Bluetooth, Bass and Treble, EQ), which matches neither remote above; flip-onn-sound-bar-and-subwoofer ships its power, volume, mute and EQ, and the brand pick loads it. Searched, nothing more: GitHub code and issues for onn soundbar and the three model numbers, Flipper-IRDB, probonopd/irdb, irext, SmartIR, the web; the FCC user manuals sit behind a bot check. No set added.\n\nREPLY (en): IR bridge needed; brand Onn and Test Power, then Find My Remote Automatically; learning the remote's buttons with a Broadlink; the TV's volume through HDMI-CEC if the TV is one the app controls over Wi-Fi; asks for the model number and a photo of the remote.\n\nUNVERIFIED: which remote the customer has; nothing was sent to an onn soundbar.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-14"
   }
  ],
- "totalCount": 201,
- "updatedAt": "2026-12-13T20:57:12Z"
+ "totalCount": 202,
+ "updatedAt": "2026-12-14T00:21:07Z"
 }
