@@ -2232,6 +2232,17 @@
    "votes": 1,
    "status": "done",
    "createdAt": "2026-12-16"
+  },
+  {
+   "id": "req-204",
+   "category": "airConditioner",
+   "brand": "Arrow",
+   "model": "RO-24SHC-S",
+   "region": "Saudi Arabia",
+   "notes": "Region SA, no sign-off; an Arabic reply. App 2.5, iOS 26.5.2, an iPhone with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nWHAT IT IS. Arrow (أرو) is the house brand of Arrow Modern Future Company, Riyadh. The RO-24SHC-S is its Quattro Smart split: 22,200 BTU, cooling only, Wi-Fi, made in China. No source says which factory builds it, and no photo shows its remote.\n\nCODES. None published for any Arrow unit. Searched: our sets, Flipper-IRDB, irext, irdb, SmartIR, tuya-local, GitHub code and issues, the maker's site, Saudi retailers, and the web in Arabic and English.\n\nCHANGED (cloud): Arrow added under Air Conditioner, found by its Arabic name and its model numbers. Its codes suit other Arrow lines; whether they suit this one is not known.\n\nREPLY (ar): Find My Remote Automatically through a bridge, which tries the codes of most such factories; asks for photos of the remote and of the indoor unit's label; offers the Wi-Fi way.\n\nUNVERIFIED: nothing was sent to an Arrow unit.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-16"
   }
  ],
  "totalCount": 202,
