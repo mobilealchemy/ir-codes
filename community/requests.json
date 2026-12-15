@@ -2221,6 +2221,17 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-14"
+  },
+  {
+   "id": "req-203",
+   "category": "tv",
+   "brand": "Sony",
+   "model": "Bravia",
+   "region": null,
+   "notes": "No sign-off and no region; a Vietnamese name, so a Vietnamese reply. App 2.5, iOS 27.3. The sender's address is not recorded.\n\nWHAT IT IS. Bravia is the name of all of Sony's TVs, so the model is not known.\n\nCODES. Sony's TV remotes all send the same codes (req-090), and the brand pick loads them (sony-tv-02). New since then: Flipper-IRDB's Sony_Bravia_K-65XR70M2, the RMF-TX840U of a 2026 BRAVIA 7 II. Its 37 shared keys are sony-tv-02's, so that set holds for the newest TVs, and it has On and Off apart. Searched, nothing more: GitHub code for RMF-TX500P, TX520P, TX600P, TX800P, TX900 and RMT-TX300P and E, and the web.\n\nWI-FI. No bridge needed: a Bravia with Google TV or Android TV pairs by a six-character code, any other by a four-digit one.\n\nCHANGED (cloud): flip-sony-bravia-k-65xr70m2, 42 keys. Sony is found by its KD-, XR- and K- model numbers, most sizes. HY260 (req-197), X96 and the Mitsubishi misspellings (req-198) are found at last: each was past the twelfth search term of its brand, where the app stops reading.\n\nREPLY (vi): scan the Wi-Fi, the row that says Android TV first, else Sony Bravia; the infrared route; asks for the model on the label.\n\nUNVERIFIED: which Bravia it is; nothing was sent to one.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-16"
   }
  ],
  "totalCount": 202,

@@ -113,6 +113,7 @@
   "flip-silver-le410004": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-skyvue-skyvue-03si-ri": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-sony-bd-rmt-b110a": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
+  "flip-sony-bravia-k-65xr70m2": {"commit": "677dcea60a8bcfb4071062bbb6bf518768505628", "source": "flipper-irdb"},
   "flip-sony-cmt-eh10": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-sony-fw-75bz40h": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-sony-rm-amu009-sony-audio-system-cmt": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
