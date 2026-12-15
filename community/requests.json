@@ -2243,8 +2243,19 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-16"
+  },
+  {
+   "id": "req-205",
+   "category": "airConditioner",
+   "brand": "Fitco",
+   "model": "2010",
+   "region": "Morocco",
+   "notes": "A French sign-off; a French reply. App 2.5, iPadOS 26.5, an iPad with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nWHAT IT IS. Fitco is a Moroccan brand. 2010 matches no Fitco model, so it is read as the year.\n\nCODES. None published for any Fitco unit. Searched: our sets, Flipper-IRDB, irext, irdb, SmartIR, LIRC, a Harmony archive, IRremoteESP8266, GitHub code and issues, the maker's site, Moroccan shops, and the web in French, Arabic, English and Chinese. A remote Moroccan shops sell for older Fitco units leads to a signal we held only in part.\n\nCHANGED (cloud): Fitco added under Air Conditioner, found by its Arabic name and its model numbers, with that signal in full: Power, every mode and fan speed, 16 to 30 °C.\n\nREPLY (fr): add it by brand through a bridge, with two other brands to try next; asks for photos of the remote and of the indoor unit's label.\n\nUNVERIFIED: which remote the unit has; nothing was sent to a Fitco unit.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-16"
   }
  ],
- "totalCount": 202,
- "updatedAt": "2026-12-14T00:21:07Z"
+ "totalCount": 205,
+ "updatedAt": "2026-12-15T22:22:45Z"
 }
