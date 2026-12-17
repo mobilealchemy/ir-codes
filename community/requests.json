@@ -2254,8 +2254,19 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-16"
+  },
+  {
+   "id": "req-206",
+   "category": "airConditioner",
+   "brand": "Valore",
+   "model": "VGr-SAC-9HP",
+   "region": null,
+   "notes": "A Ukrainian sign-off and no region; a Ukrainian reply. App 2.5, iOS 27.2.1, an iPhone with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nWHAT IT IS. Valore (written Valora in the request) is a brand sold in Ukraine. Two sources say its VGr-SAC wall splits (7, 9 and 12) are made by GREE; its portable units come from Midea. The VGr remote is a plain eight-button one with GREE's T-ON/T-OFF timer.\n\nCODES. None published for a Valore remote. Searched: our sets, Flipper-IRDB, irdb, SmartIR, IRremoteESP8266, a Harmony archive, GitHub issues, Ukrainian remote shops and dealers, and the web in Ukrainian, Russian and English.\n\nCHANGED (cloud): Valore added under Air Conditioner with GREE's codes, found as Valora and by its VGr-SAC model numbers.\n\nREPLY (uk): add it by brand through a bridge, and Find My Remote Automatically if it doesn't respond; asks for a photo of the remote's back and of the indoor unit's label.\n\nUNVERIFIED: which GREE remote the VGr is; nothing was sent to a Valore unit.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-18"
   }
  ],
- "totalCount": 205,
- "updatedAt": "2026-12-15T22:22:45Z"
+ "totalCount": 206,
+ "updatedAt": "2026-12-17T21:38:13Z"
 }
