@@ -270,9 +270,9 @@
    "brand": "ASUS",
    "model": "G18 (Windows 11)",
    "region": null,
-   "notes": "Windows PC control isn't supported yet: laptops have no IR receiver and the app has no PC companion protocol. Logged to gauge demand for PC control.",
+   "notes": "Computers can be added from 2.5: choose Computer when adding a device. Not tried on this model.",
    "votes": 1,
-   "status": "open",
+   "status": "done",
    "createdAt": "2026-09-11"
   },
   {
@@ -2265,8 +2265,52 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-18"
+  },
+  {
+   "id": "req-207",
+   "category": "computer",
+   "brand": "Sharp",
+   "model": "2026",
+   "region": null,
+   "notes": "No region; a Malay reply. App 2.5, iOS 18.6.2. Sender address not recorded.\n\nWHAT IT IS. Filed under Computer with the year as its model, so it may be a laptop or a TV.\n\nSUPPORTED. A computer can be added from 2.5: choose Computer when adding a device.\n\nREPLY (ms): how to set a computer up, and the ways to add a Sharp TV; asks which it is and for the model number.\n\nUNVERIFIED: nothing was tried on a Sharp computer.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-19"
+  },
+  {
+   "id": "req-208",
+   "category": "tv",
+   "brand": "Sharp",
+   "model": "Segi empat panjang (no model given)",
+   "region": "Indonesia",
+   "notes": "An Indonesian sign-off and region; an Indonesian reply. App 2.5, iOS 26.1. Sender address not recorded.\n\nWHAT IT IS. The model field says only that it is rectangular, so the kind of TV isn't known.\n\nSUPPORTED. An Android or Google TV can be added over Wi-Fi; any other Sharp TV needs an IR bridge.\n\nREPLY (id): both ways; asks for the model number on the label.\n\nUNVERIFIED: which TV it is; nothing was tried on a Sharp TV.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-20"
+  },
+  {
+   "id": "req-209",
+   "category": "airConditioner",
+   "brand": "Sharp",
+   "model": "AH-A12SEY",
+   "region": "Indonesia",
+   "notes": "An Indonesian sign-off and region; an Indonesian reply. App 2.5, iOS 26.6.1, an iPhone with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nCODES. No capture of a SEY remote was found. The replacement remotes sold for it are the ones sold for the AH-A9BEY (req-187), so the codes sent when Sharp is picked are the likely ones. No cloud change.\n\nREPLY (id): pick Sharp through a bridge, then the A903 and A705 sets; asks for photos of the remote.\n\nUNVERIFIED: nothing was sent to a Sharp unit.",
+   "votes": 1,
+   "status": "in_progress",
+   "createdAt": "2026-12-22"
+  },
+  {
+   "id": "req-210",
+   "category": "airConditioner",
+   "brand": "Haas",
+   "model": "N (no model given)",
+   "region": "Saudi Arabia",
+   "notes": "Region Saudi Arabia and an Arabic sign-off; an Arabic reply. App 2.5, iOS 27.2.1, an iPhone with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nWHAT IT IS. Haas (هاس) is a brand sold in Saudi Arabia. Its units come with at least two kinds of remote, so one set of codes can't suit them all.\n\nCODES. None published for a Haas unit.\n\nCHANGED (cloud): Haas added under Air Conditioner, with codes that should suit one of the two remotes.\n\nREPLY (ar): how to tell the remotes apart and which brand to pick for each; asks for photos of the remote and of the indoor unit's label.\n\nUNVERIFIED: which remote this customer has; nothing was sent to a Haas unit.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-22"
   }
  ],
- "totalCount": 206,
- "updatedAt": "2026-12-17T21:38:13Z"
+ "totalCount": 210,
+ "updatedAt": "2026-12-22T01:38:07Z"
 }
