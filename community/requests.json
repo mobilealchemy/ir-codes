@@ -2320,8 +2320,19 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-25"
+  },
+  {
+   "id": "req-212",
+   "category": "tv",
+   "brand": "Godfrey",
+   "model": "Smart TV (no model given)",
+   "region": "",
+   "notes": "A French sign-off; a French reply. No region given. App 2.5, iOS 26.7.3. Sender address not recorded.\n\nWHAT IT IS. A brand sold in West and East Africa and the Gulf. Its smart TVs have apps, so they should work over Wi-Fi with no extra device; the plain ones need an IR bridge.\n\nCODES. None published for a Godfrey TV.\n\nCHANGED (cloud): searching Godfrey in the TV brand list now leads to Android TV.\n\nREPLY (fr): scan the Wi-Fi first, then the setting to switch on on the TV; asks for the number on the label and a photo of the remote.\n\nUNVERIFIED: which model it is; not tried on a set.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-25"
   }
  ],
- "totalCount": 211,
- "updatedAt": "2026-12-24T18:29:50Z"
+ "totalCount": 212,
+ "updatedAt": "2026-12-24T21:41:50Z"
 }
