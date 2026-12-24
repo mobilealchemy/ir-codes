@@ -2309,8 +2309,19 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-22"
+  },
+  {
+   "id": "req-211",
+   "category": "airConditioner",
+   "brand": "Samsung",
+   "model": "kurang tau (no model given)",
+   "region": "Indonesia",
+   "notes": "Region Denpasar and an Indonesian sign-off; an Indonesian reply. App 2.5, iOS 26.3, an iPhone with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nWHAT IT IS. The model field says they don't know it. Samsung's air conditioners come with at least three kinds of remote, so one set of codes can't suit them all.\n\nCHANGED (cloud): three new sets under Samsung, one for each kind of remote, in place of the two there before.\n\nREPLY (id): which set goes with which remote; asks for photos of the remote and of the indoor unit's label.\n\nUNVERIFIED: which remote this customer has; nothing was sent to a Samsung unit.",
+   "votes": 1,
+   "status": "open",
+   "createdAt": "2026-12-25"
   }
  ],
- "totalCount": 210,
- "updatedAt": "2026-12-23T03:04:04Z"
+ "totalCount": 211,
+ "updatedAt": "2026-12-24T18:29:50Z"
 }
