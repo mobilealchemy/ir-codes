@@ -1,30 +1,1 @@
-{
-  "id": "irdb-kenwood-cd-player-184,-1",
-  "brand": "Kenwood",
-  "category": "audioReceiver",
-  "model": "184, -1",
-  "version": 1,
-  "codes": [
-    {
-      "key": "stop",
-      "protocolName": "nec",
-      "device": 184,
-      "subdevice": -1,
-      "function": 201
-    },
-    {
-      "key": "pause",
-      "protocolName": "nec",
-      "device": 184,
-      "subdevice": -1,
-      "function": 203
-    },
-    {
-      "key": "play",
-      "protocolName": "nec",
-      "device": 184,
-      "subdevice": -1,
-      "function": 203
-    }
-  ]
-}
+IRv2ñküƒJšœÂÏ ÿ*m„›Bık§ÜÆ_%w=ƒÖ(Ÿ{¤eÎwºğ‚ÄˆÄd^OoÏ÷åˆ€É¼bºûS©¯%2 ª+=qÄ—–És‡ìÚhÏ1!ñ5gÀYÂ«úQÎR(Püùb\\X9T"’JÛ¨ÕñKlûO|ˆ(‚å:‚ÄQ^½Êld@7‰<õ»¢=.5,ºïô=óæÿVpô”Ï¸ØêŒjC»eÇèçÒ±«GƒpeZúş6ı«™Å°ë)nÀ|õó”OFØûºcıâ¸ü¼æ7u¸(ÜöŠ.ÁôioŠ™ÏO„íş€ï«ôaèpÜ¹ùo¸¹™â:Vİi'JKìjmÕÜü+­´ ¯òb”6/¿l‹»í™¾Zª£Pñ¶´–™y†²SÊB	EÛ¸*ôeõ¦RßpşK¢õBÖíÎß£N›ØÍ†ß¡\br–®ş÷Ö„sÌ+rD*È¬Eä¥¹MúV÷ó^5M†

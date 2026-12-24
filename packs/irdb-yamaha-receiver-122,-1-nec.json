@@ -1,23 +1,1 @@
-{
-  "id": "irdb-yamaha-receiver-122,-1-nec",
-  "brand": "Yamaha",
-  "category": "audioReceiver",
-  "model": "122, -1",
-  "version": 1,
-  "codes": [
-    {
-      "key": "powerOn",
-      "protocolName": "nec",
-      "device": 122,
-      "subdevice": -1,
-      "function": 29
-    },
-    {
-      "key": "powerOff",
-      "protocolName": "nec",
-      "device": 122,
-      "subdevice": -1,
-      "function": 30
-    }
-  ]
-}
+IRv2.¤Âýý˜A_žÇxMòðÉÝ|(3Øçª¯R—ËO^-lJ¸[-9…í*DhõÙ—®ŽÓHNª'IR5p,Ì€?¡+P™Íá=›¤†¼\Â½Ôoæ÷oÃÔ_t¤Ž%ÓoÄ¬ÈuRB–tØÈVêMzˆÀƒÉeZ¼×Ð>SÖÚÏÐÌïø˜˜À:¼H@oQ´Y‚çczÿ BûüYžAýäMAýŽŽµö¼ƒU§w&'úøæG°–åmÌÝï(î˜(Ð	Á<¹°¼Ùjy¡k›ŠØ¤Öb:Lúoô-¾I£pq¢åi³Åä<;©žz×TˆÕ{zæÙ­vÆ›R¾¹÷ü+Ï&oBP—é¦Šÿ!Ža‡Äé¬-âªè&’Êâ6‡Dº»&QÄèw¤¥ÂÂ	ì€ÍÌ†É¶I

@@ -1,44 +1,5 @@
-{
-  "id": "irdb-audio-control-receiver-16,-1",
-  "brand": "Audio Control",
-  "category": "audioReceiver",
-  "model": "16, -1",
-  "version": 1,
-  "codes": [
-    {
-      "key": "shuffle",
-      "protocolName": "rc5",
-      "device": 16,
-      "subdevice": -1,
-      "function": 48
-    },
-    {
-      "key": "repeat",
-      "protocolName": "rc5",
-      "device": 16,
-      "subdevice": -1,
-      "function": 49
-    },
-    {
-      "key": "ok",
-      "protocolName": "rc5",
-      "device": 16,
-      "subdevice": -1,
-      "function": 87
-    },
-    {
-      "key": "powerOn",
-      "protocolName": "rc5",
-      "device": 16,
-      "subdevice": -1,
-      "function": 123
-    },
-    {
-      "key": "powerOff",
-      "protocolName": "rc5",
-      "device": 16,
-      "subdevice": -1,
-      "function": 124
-    }
-  ]
-}
+IRv2h*n†¿áMäloÀ†á3rÕ€~ğv„^‹;¬©,vÁÓ„òxC7ã{›oÂ3¿°ç‹¸ä£Ğ¦ş¶ÌB3™ct~ˆ%q
+\U~7ûÓ4»'	jõÆrAsk	£Ô–Ü‰ÿ6{W›îP81]eìUš(ù‚kØ8ûo‹~«'<#p]µ‰À§( ŞkŠ,„9+fõ£Zèğ<¤¨®Z›ñÈªõÙT­q‰Ş,\8ç\ŒÖJÖgˆS£Úô‹ùµ3ÛßñÇ1£<ã!¡ÑµßÃñëÿ~=ekµí¹Á†šh61'x‚ª=ù‡º¢å	/Ewf|âv´f¥U‚:
+¡·‹ÖèO\\$dP¯ï¥¦ÜŸÃ•—Ãã¶y¨À;ÜX) ĞÕR™r#g·ï6f¥INãÅ&8_¥¿ÓÃ…­GnÖ+‡á:;26.ƒ=´Ma
+Ğ×Ã*UñÕı<î\„Üø¹òwLyõıré“N(Ä˜zÃ½7ªešĞ2vá
+^ä„wòÏC–‡z×ÔäÒ×ÛSR$8¶RÅıLŒ2Âğ<ÿˆ´ËC¤fcŸ¡'“xÄ–;f-âô¸xF*ËŠNô5èÉîÆš¶‚VG€dñdc8I¬5'Àj]->“PC¯š±)"Í¶f)047VM«ıØ0™§c„ÊrøéÄºrÔ§3[—4¸weùŸÆÚgATÈÁ

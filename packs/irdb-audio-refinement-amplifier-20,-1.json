@@ -1,65 +1,5 @@
-{
-  "id": "irdb-audio-refinement-amplifier-20,-1",
-  "brand": "Audio Refinement",
-  "category": "audioReceiver",
-  "model": "20, -1",
-  "version": 1,
-  "codes": [
-    {
-      "key": "power",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 13
-    },
-    {
-      "key": "volumeUp",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 16
-    },
-    {
-      "key": "volumeDown",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 17
-    },
-    {
-      "key": "mute",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 29
-    },
-    {
-      "key": "tuner",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 43
-    },
-    {
-      "key": "cd",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 45
-    },
-    {
-      "key": "play",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 53
-    },
-    {
-      "key": "stop",
-      "protocolName": "rc5",
-      "device": 20,
-      "subdevice": -1,
-      "function": 54
-    }
-  ]
-}
+IRv2Ï˝Aíp^˙Aô√Â≥ü
+è <5›}8ÚÚáh™2¡⁄ﬂÂO‚®AÉoe\+¢gh+‘^\?Õ˝ƒgsøÊLá◊&Ô∏-yè©Ω¯‡6˚~‚ÇÆlKÆê∂©t≤ë˝;vV{¨Çm=M»p ﬂËNÌâÏ§&âévÚ,t.ú<≥&,l≠L¿$bøCVZtïÕyLÑ2»l]z√UÓ_ús@£Ù<ÁY´@Åı~C~ò‹»G≥»Ù“ΩLnÎ¢πr—s˚¯∫*mJÌ-◊Ë	∑+ˇñu.Â¡	=äA4ööá˛îÜä-ôp
+≤¿ÅÆvGﬁ∆wõ{b˚CÂÙ@•Z√§b2‡ø”Å,üÇ$6kd8ÿ¢xÖËﬁ˘o≠∞µv¬gâH˙gCÎ)ÒV|ò…ÔÆ¶âéı∏ÿt§uv* ´0Jy}˚x,>x≠]Ç´é3¨Öw#Él[ı
+pæ<ı?¶ã;%ƒó&ª#H™ªü-1Í)t”≈“πdÒ‰iñ‹ó=HHå•}Ia]d”¸À∆ıvvÍK"}Íñì’zÅ,èCâ«W∑<ÿ‰±Ldí@ã∞AAß+•H§ı\?éM}/:@ä?ÕVÜÕ—6®ÒÜu¸0∑QË_hzGak$=ñ–p∞ﬂ¯›ˆ 
+‡âL…°ZZØ¿sÕÆÍDg_¶fÃ(<!√	7LQÆå“Ì¥ΩÅd4ﬁ%¯J˝(èM+yå©≤m÷z”„†ÆØzèÇfPV!ºH&Kl~«•?2ŒﬂèÿZçZ}ÿY¸^Ju(ƒñ*≤gõásÀ≠˘ñ!k ‚M¶∞Oõ™Ó,>rÙ +#l_“Í8⁄fQÈ)Ó8U)&_p àN£p/·#:ÄhA¡Ãx"ëñ¢TS%5}A^`mJSBÛ÷òÌÇ∏|ß7-Æ·•∂‘ 5o1|u˚íMS#≤πù2f€1 A◊ıÄ‹Miå√:VÆÊ¬je≠@·ûhÁ¬‚c®Uõp6 ˜∞¯G¿»Sü¬ˇ/`)‘n„(–P{x´ª0-Ê∞öSíVn÷~';#}>C§◊á

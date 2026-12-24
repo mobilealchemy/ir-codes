@@ -1,51 +1,2 @@
-{
-  "id": "irdb-marantz-tv-80,-1-nec1",
-  "brand": "Marantz",
-  "category": "tv",
-  "model": "80, -1",
-  "version": 1,
-  "codes": [
-    {
-      "key": "input",
-      "protocolName": "nec",
-      "device": 80,
-      "subdevice": -1,
-      "function": 9
-    },
-    {
-      "key": "mute",
-      "protocolName": "nec",
-      "device": 80,
-      "subdevice": -1,
-      "function": 11
-    },
-    {
-      "key": "volumeUp",
-      "protocolName": "nec",
-      "device": 80,
-      "subdevice": -1,
-      "function": 18
-    },
-    {
-      "key": "volumeDown",
-      "protocolName": "nec",
-      "device": 80,
-      "subdevice": -1,
-      "function": 21
-    },
-    {
-      "key": "power",
-      "protocolName": "nec",
-      "device": 80,
-      "subdevice": -1,
-      "function": 23
-    },
-    {
-      "key": "menu",
-      "protocolName": "nec",
-      "device": 80,
-      "subdevice": -1,
-      "function": 83
-    }
-  ]
-}
+IRv2Ùò†+y=*û'|jô ßÄ<Øé~–ì+>ÇŠŠ b,‰ßü¶©Ğ2Vöîä™ã{üŞ¿B,6Õ„S±˜Ÿğ·… €]JwL•D¦DjI6ØŸ,0ÜÓ:ÍÅùóuM˜ıßP¼CYó‡YÉÑØtÓ®‘|TÓ]	øÇŞÂVÖ]Kü7ş<):/º÷ˆ²qT0tš¨f©Ë0\•Ø—a4âŸëÔRŠ’nüOIç$½ƒaÇÜJOû 
+úF•Çı&—WÜ&äìH`5h¯½±ëc]˜ø¥w<BœPšsg|±|>È"’<Õ[>eèh§I•4œN—[j¬f [(ë[+ÄÕS…™m+.™N†/À©¶o5Ù™ºN<45viØI@¦ıLÇ­1¸4!àŠI-ßü•?sL ÔŠ§È<ß×ÂÓp|[È®>1Ùsq±ï÷¼àÕNmŒgUAşP7-»·Ïs¹ª&êş0´mŸ`¾«ı<Ã½èF%Àü¦{£ı»tİ4®‡=ıÙfÚ´è6åcÛ=sãjæûgÉa²éó“¹É†¬ü·õ~™ÏNİTr×<E#öZ6Yİ‘1ˆóû%{„úğ«æÖKŠŸ—ÙRfEî9k¡Wü½Ã±ÛÅ¬}à¾íCöz*Ïçò|M¦oQŸ`èà>ş`-4Ó]0Ã‡Æº=,ÑBˆ>KÛâı‹“.9€H°›=³Á—Y~‚›?šÎZ$F8²«„æ(ÿËûÖyÅ¨¢\ıpG½¾µÀã¨|Ì9[Í¡N~¹‰u™ã
