@@ -1,0 +1,121 @@
+{
+  "id": "irdb-kenwood-amplifier-184,0",
+  "brand": "Kenwood",
+  "category": "audioReceiver",
+  "model": "184, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 128
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 129
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 130
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 131
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 132
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 133
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 134
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 135
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 136
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 137
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 151
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 154
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 155
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 156
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 157
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 0,
+      "function": 204
+    }
+  ]
+}

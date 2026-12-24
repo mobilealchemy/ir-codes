@@ -1,0 +1,79 @@
+{
+  "id": "irdb-aoc-tv-0,189",
+  "brand": "AOC",
+  "category": "tv",
+  "model": "0, 189",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 21
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 22
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 23
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 25
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 26
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 27
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 29
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 30
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 31
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 189,
+      "function": 65
+    }
+  ]
+}

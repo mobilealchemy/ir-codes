@@ -1,0 +1,79 @@
+{
+  "id": "irdb-harman-kardon-receiver-134,118",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "134, 118",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 0
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 1
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 27
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 29
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 40
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 41
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 43
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 44
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 54
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 118,
+      "function": 56
+    }
+  ]
+}

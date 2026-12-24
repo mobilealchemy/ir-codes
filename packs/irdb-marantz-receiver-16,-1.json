@@ -1,0 +1,121 @@
+{
+  "id": "irdb-marantz-receiver-16,-1",
+  "brand": "Marantz",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "sleep",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "exit",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 83
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 86
+    }
+  ]
+}

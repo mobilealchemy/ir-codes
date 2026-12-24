@@ -1,0 +1,100 @@
+{
+  "id": "irdb-panasonic-dvd-player-160,34",
+  "brand": "Panasonic",
+  "category": "mediaPlayer",
+  "model": "160, 34",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 0
+    },
+    {
+      "key": "pause",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 6
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 51
+    },
+    {
+      "key": "right",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 54
+    },
+    {
+      "key": "left",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 55
+    },
+    {
+      "key": "repeat",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 71
+    },
+    {
+      "key": "info",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 87
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 174
+    },
+    {
+      "key": "settings",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 181
+    },
+    {
+      "key": "menu",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 192
+    },
+    {
+      "key": "exit",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 196
+    },
+    {
+      "key": "back",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 196
+    },
+    {
+      "key": "ok",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 34,
+      "function": 198
+    }
+  ]
+}

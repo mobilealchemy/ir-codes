@@ -1,0 +1,191 @@
+{
+  "id": "irdb-integra-receiver-210,108-nec1",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 108",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 24
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 24
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 68
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 71
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 72
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 76
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 77
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 77
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 78
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 83
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 83
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 84
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 84
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 85
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 85
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 140
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 141
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 142
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 147
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 150
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 158
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 203
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 212
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 214
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 214
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 216
+    }
+  ]
+}

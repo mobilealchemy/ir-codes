@@ -1,0 +1,142 @@
+{
+  "id": "irdb-digital-projection-projector-32,-1",
+  "brand": "Digital Projection",
+  "category": "projector",
+  "model": "32, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 129
+    }
+  ]
+}

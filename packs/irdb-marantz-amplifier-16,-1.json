@@ -1,0 +1,30 @@
+{
+  "id": "irdb-marantz-amplifier-16,-1",
+  "brand": "Marantz",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 17
+    }
+  ]
+}

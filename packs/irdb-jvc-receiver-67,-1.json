@@ -1,0 +1,23 @@
+{
+  "id": "irdb-jvc-receiver-67,-1",
+  "brand": "JVC",
+  "category": "audioReceiver",
+  "model": "67, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelDown",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 25
+    }
+  ]
+}

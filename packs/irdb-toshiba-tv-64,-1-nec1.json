@@ -1,0 +1,156 @@
+{
+  "id": "irdb-toshiba-tv-64,-1-nec1",
+  "brand": "Toshiba",
+  "category": "tv",
+  "model": "64, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 88
+    }
+  ]
+}

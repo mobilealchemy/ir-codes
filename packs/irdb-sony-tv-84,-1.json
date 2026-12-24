@@ -1,0 +1,30 @@
+{
+  "id": "irdb-sony-tv-84,-1",
+  "brand": "Sony",
+  "category": "tv",
+  "model": "84, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "sony15",
+      "device": 84,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "sony15",
+      "device": 84,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "sony15",
+      "device": 84,
+      "subdevice": -1,
+      "function": 47
+    }
+  ]
+}

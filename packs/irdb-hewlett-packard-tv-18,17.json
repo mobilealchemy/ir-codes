@@ -1,0 +1,177 @@
+{
+  "id": "irdb-hewlett-packard-tv-18,17",
+  "brand": "Hewlett Packard",
+  "category": "tv",
+  "model": "18, 17",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 9
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 10
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 13
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 17
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 30
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 31
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 84
+    },
+    {
+      "key": "exit",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 85
+    },
+    {
+      "key": "input",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 139
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 167
+    },
+    {
+      "key": "sleep",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 168
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 169
+    },
+    {
+      "key": "back",
+      "protocolName": "rc6-6",
+      "device": 18,
+      "subdevice": 17,
+      "function": 215
+    }
+  ]
+}

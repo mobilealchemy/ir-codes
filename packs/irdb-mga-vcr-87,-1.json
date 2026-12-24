@@ -1,0 +1,100 @@
+{
+  "id": "irdb-mga-vcr-87,-1",
+  "brand": "MGA",
+  "category": "mediaPlayer",
+  "model": "87, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit2",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "power",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "play",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit3",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "record",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit4",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "stop",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "pause",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit6",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit7",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit8",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit9",
+      "protocolName": "mitsubishi",
+      "device": 87,
+      "subdevice": -1,
+      "function": 56
+    }
+  ]
+}

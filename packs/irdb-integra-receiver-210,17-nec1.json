@@ -1,0 +1,58 @@
+{
+  "id": "irdb-integra-receiver-210,17-nec1",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 17",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 3
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 4
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 5
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 9
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 10
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 17,
+      "function": 11
+    }
+  ]
+}

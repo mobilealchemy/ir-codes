@@ -1,0 +1,128 @@
+{
+  "id": "irdb-copland-cd-player-128,114",
+  "brand": "Copland",
+  "category": "audioReceiver",
+  "model": "128, 114",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 5
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 8
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 9
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 12
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 13
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 15
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 16
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 17
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 18
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 19
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 20
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 21
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 23
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 24
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 27
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 114,
+      "function": 93
+    }
+  ]
+}

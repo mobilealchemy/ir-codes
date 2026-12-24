@@ -1,0 +1,30 @@
+{
+  "id": "irdb-onkyo-integra-receiver-210,108-nec1",
+  "brand": "Onkyo Integra",
+  "category": "audioReceiver",
+  "model": "210, 108",
+  "version": 1,
+  "codes": [
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 77
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 85
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 108,
+      "function": 140
+    }
+  ]
+}

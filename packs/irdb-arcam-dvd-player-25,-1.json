@@ -1,0 +1,261 @@
+{
+  "id": "irdb-arcam-dvd-player-25,-1",
+  "brand": "Arcam",
+  "category": "mediaPlayer",
+  "model": "25, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "next",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "previous",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "eject",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "back",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "settings",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 86
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 123
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 25,
+      "subdevice": -1,
+      "function": 124
+    }
+  ]
+}

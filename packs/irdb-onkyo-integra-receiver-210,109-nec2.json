@@ -1,0 +1,37 @@
+{
+  "id": "irdb-onkyo-integra-receiver-210,109-nec2",
+  "brand": "Onkyo Integra",
+  "category": "audioReceiver",
+  "model": "210, 109",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 0
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 1
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 3
+    }
+  ]
+}

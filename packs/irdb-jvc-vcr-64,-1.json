@@ -1,0 +1,23 @@
+{
+  "id": "irdb-jvc-vcr-64,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "64, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": -1,
+      "function": 30
+    }
+  ]
+}

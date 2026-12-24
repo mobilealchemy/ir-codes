@@ -1,0 +1,226 @@
+{
+  "id": "irdb-harman-kardon-dvd-player-130,114-nec1",
+  "brand": "Harman Kardon",
+  "category": "mediaPlayer",
+  "model": "130, 114",
+  "version": 1,
+  "codes": [
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 32
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 33
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 34
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 36
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 38
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 39
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 40
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 41
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 42
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 43
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 44
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 45
+    },
+    {
+      "key": "previous",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 48
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 49
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 51
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 53
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 62
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 76
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 77
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 96
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 97
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 98
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 99
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 100
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 101
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 102
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 103
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 104
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 105
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 109
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 110
+    }
+  ]
+}

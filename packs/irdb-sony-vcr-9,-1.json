@@ -1,0 +1,51 @@
+{
+  "id": "irdb-sony-vcr-9,-1",
+  "brand": "Sony",
+  "category": "mediaPlayer",
+  "model": "9, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "sony12",
+      "device": 9,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "pause",
+      "protocolName": "sony12",
+      "device": 9,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "play",
+      "protocolName": "sony12",
+      "device": 9,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "rewind",
+      "protocolName": "sony12",
+      "device": 9,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "sony12",
+      "device": 9,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "record",
+      "protocolName": "sony12",
+      "device": 9,
+      "subdevice": -1,
+      "function": 30
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "irdb-yamaha-receiver-122,-1-pioneer",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "122, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "phono",
+      "protocolName": "pioneer",
+      "device": 122,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "tuner",
+      "protocolName": "pioneer",
+      "device": 122,
+      "subdevice": -1,
+      "function": 22
+    }
+  ]
+}

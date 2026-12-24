@@ -1,0 +1,93 @@
+{
+  "id": "irdb-panasonic-tv-128,0",
+  "brand": "Panasonic",
+  "category": "tv",
+  "model": "128, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "sleep",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 15
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 32
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 33
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 51
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 52
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 53
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 62
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 63
+    },
+    {
+      "key": "menu",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 82
+    },
+    {
+      "key": "freeze",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 99
+    },
+    {
+      "key": "exit",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 211
+    },
+    {
+      "key": "back",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 0,
+      "function": 212
+    }
+  ]
+}

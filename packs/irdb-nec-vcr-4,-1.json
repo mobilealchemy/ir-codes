@@ -1,0 +1,30 @@
+{
+  "id": "irdb-nec-vcr-4,-1",
+  "brand": "NEC",
+  "category": "mediaPlayer",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 27
+    }
+  ]
+}

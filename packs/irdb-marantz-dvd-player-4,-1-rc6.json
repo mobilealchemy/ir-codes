@@ -1,0 +1,282 @@
+{
+  "id": "irdb-marantz-dvd-player-4,-1-rc6",
+  "brand": "Marantz",
+  "category": "mediaPlayer",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "info",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "next",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "previous",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "eject",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 66
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 84
+    },
+    {
+      "key": "up",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 88
+    },
+    {
+      "key": "down",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 89
+    },
+    {
+      "key": "left",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 90
+    },
+    {
+      "key": "right",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 91
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 92
+    },
+    {
+      "key": "back",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 113
+    },
+    {
+      "key": "settings",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 130
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 211
+    },
+    {
+      "key": "pageUp",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 245
+    },
+    {
+      "key": "pageDown",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 246
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 247
+    }
+  ]
+}

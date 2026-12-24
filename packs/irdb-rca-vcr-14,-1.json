@@ -1,0 +1,149 @@
+{
+  "id": "irdb-rca-vcr-14,-1",
+  "brand": "RCA",
+  "category": "mediaPlayer",
+  "model": "14, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "record",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "pause",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "stop",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 57
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 58
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 59
+    },
+    {
+      "key": "info",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "fanSpeedUp",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "input",
+      "protocolName": "rca",
+      "device": 14,
+      "subdevice": -1,
+      "function": 71
+    }
+  ]
+}

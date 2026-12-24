@@ -1,0 +1,30 @@
+{
+  "id": "irdb-samsung-air-conditioner-1,8",
+  "brand": "Samsung",
+  "category": "airConditioner",
+  "model": "1, 8",
+  "version": 1,
+  "codes": [
+    {
+      "key": "sleep",
+      "protocolName": "samsung20",
+      "device": 1,
+      "subdevice": 8,
+      "function": 39
+    },
+    {
+      "key": "fanSpeedUp",
+      "protocolName": "samsung20",
+      "device": 1,
+      "subdevice": 8,
+      "function": 52
+    },
+    {
+      "key": "power",
+      "protocolName": "samsung20",
+      "device": 1,
+      "subdevice": 8,
+      "function": 63
+    }
+  ]
+}

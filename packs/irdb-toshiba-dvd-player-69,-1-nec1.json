@@ -1,0 +1,212 @@
+{
+  "id": "irdb-toshiba-dvd-player-69,-1-nec1",
+  "brand": "Toshiba",
+  "category": "mediaPlayer",
+  "model": "69, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 43
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 129
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 132
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 245
+    }
+  ]
+}

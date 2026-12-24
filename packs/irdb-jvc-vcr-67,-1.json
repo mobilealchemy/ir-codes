@@ -1,0 +1,254 @@
+{
+  "id": "irdb-jvc-vcr-67,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "67, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "record",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "stop",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "eject",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "rewind",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "power",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "play",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "pause",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "input",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "right",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "left",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "menu",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "mute",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "down",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "up",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit1",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit2",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit3",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "digit4",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "digit5",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "info",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit6",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "digit7",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit8",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit9",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "fanSpeedUp",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "digit0",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "repeat",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "sleep",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "ok",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "jvc",
+      "device": 67,
+      "subdevice": -1,
+      "function": 173
+    }
+  ]
+}

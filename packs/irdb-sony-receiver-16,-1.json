@@ -1,0 +1,100 @@
+{
+  "id": "irdb-sony-receiver-16,-1",
+  "brand": "Sony",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "mute",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "power",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "phono",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "tuner",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "tape",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "cd",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "sleep",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 96
+    },
+    {
+      "key": "ok",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 107
+    },
+    {
+      "key": "dvd",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 107
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "irdb-yamaha-projector-240,-1",
+  "brand": "Yamaha",
+  "category": "projector",
+  "model": "240, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "proton",
+      "device": 240,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "menu",
+      "protocolName": "proton",
+      "device": 240,
+      "subdevice": -1,
+      "function": 134
+    }
+  ]
+}

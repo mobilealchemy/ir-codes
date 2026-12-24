@@ -1,0 +1,23 @@
+{
+  "id": "irdb-curtis-mathes-vcr-144,1",
+  "brand": "Curtis Mathes",
+  "category": "mediaPlayer",
+  "model": "144, 1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanSpeedUp",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 1,
+      "function": 10
+    },
+    {
+      "key": "menu",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 1,
+      "function": 86
+    }
+  ]
+}

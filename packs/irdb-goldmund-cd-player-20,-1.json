@@ -1,0 +1,44 @@
+{
+  "id": "irdb-goldmund-cd-player-20,-1",
+  "brand": "Goldmund",
+  "category": "audioReceiver",
+  "model": "20, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "shuffle",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 54
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "irdb-escient-dvd-player-1,22",
+  "brand": "Escient",
+  "category": "mediaPlayer",
+  "model": "1, 22",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 8
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 15
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 32
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 34
+    },
+    {
+      "key": "record",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 35
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 36
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 37
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 48
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 65
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc6-6",
+      "device": 1,
+      "subdevice": 22,
+      "function": 66
+    }
+  ]
+}

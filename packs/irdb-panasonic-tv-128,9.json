@@ -1,0 +1,72 @@
+{
+  "id": "irdb-panasonic-tv-128,9",
+  "brand": "Panasonic",
+  "category": "tv",
+  "model": "128, 9",
+  "version": 1,
+  "codes": [
+    {
+      "key": "guide",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 135
+    },
+    {
+      "key": "pause",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 193
+    },
+    {
+      "key": "play",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 192
+    },
+    {
+      "key": "stop",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 194
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 195
+    },
+    {
+      "key": "rewind",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 196
+    },
+    {
+      "key": "record",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 197
+    },
+    {
+      "key": "previous",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 220
+    },
+    {
+      "key": "next",
+      "protocolName": "panasonic",
+      "device": 128,
+      "subdevice": 9,
+      "function": 221
+    }
+  ]
+}

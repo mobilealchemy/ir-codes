@@ -1,0 +1,149 @@
+{
+  "id": "irdb-mcintosh-dvd-player-128,80",
+  "brand": "McIntosh",
+  "category": "mediaPlayer",
+  "model": "128, 80",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 1
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 4
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 7
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 8
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 10
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 11
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 13
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 15
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 16
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 21
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 80
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 81
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 82
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 83
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 84
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 85
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 86
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 87
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 88
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 80,
+      "function": 89
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "irdb-marantz-tv-80,-1-nec1",
+  "brand": "Marantz",
+  "category": "tv",
+  "model": "80, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 83
+    }
+  ]
+}

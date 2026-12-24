@@ -1,0 +1,247 @@
+{
+  "id": "irdb-loewe-tv-0,-1",
+  "brand": "Loewe",
+  "category": "tv",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "guide",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "green",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "red",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "dvd",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "blue",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "yellow",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 43
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "freeze",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "exit",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 90
+    },
+    {
+      "key": "sleep",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 91
+    }
+  ]
+}

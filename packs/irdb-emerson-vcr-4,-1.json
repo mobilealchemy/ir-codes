@@ -1,0 +1,23 @@
+{
+  "id": "irdb-emerson-vcr-4,-1",
+  "brand": "Emerson",
+  "category": "mediaPlayer",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 3
+    }
+  ]
+}

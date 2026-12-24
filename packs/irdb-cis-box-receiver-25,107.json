@@ -1,0 +1,65 @@
+{
+  "id": "irdb-cis-box-receiver-25,107",
+  "brand": "CIS BOX",
+  "category": "audioReceiver",
+  "model": "25, 107",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 19
+    },
+    {
+      "key": "tuner",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 33
+    },
+    {
+      "key": "tape",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 35
+    },
+    {
+      "key": "cd",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 37
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 46
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 47
+    },
+    {
+      "key": "dvd",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 107,
+      "function": 125
+    }
+  ]
+}

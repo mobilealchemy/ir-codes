@@ -1,0 +1,51 @@
+{
+  "id": "irdb-philips-receiver-16,-1",
+  "brand": "Philips",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 86
+    }
+  ]
+}

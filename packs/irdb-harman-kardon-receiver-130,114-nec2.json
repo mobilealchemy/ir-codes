@@ -1,0 +1,65 @@
+{
+  "id": "irdb-harman-kardon-receiver-130,114-nec2",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "130, 114",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 83
+    },
+    {
+      "key": "guide",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 93
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 132
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 137
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 153
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 154
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 193
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 194
+    }
+  ]
+}

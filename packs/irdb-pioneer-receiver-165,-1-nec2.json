@@ -1,0 +1,23 @@
+{
+  "id": "irdb-pioneer-receiver-165,-1-nec2",
+  "brand": "Pioneer",
+  "category": "audioReceiver",
+  "model": "165, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 165,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 165,
+      "subdevice": -1,
+      "function": 27
+    }
+  ]
+}

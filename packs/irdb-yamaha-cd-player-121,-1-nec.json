@@ -1,0 +1,23 @@
+{
+  "id": "irdb-yamaha-cd-player-121,-1-nec",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "121, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 8
+    }
+  ]
+}

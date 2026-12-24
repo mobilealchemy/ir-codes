@@ -1,0 +1,86 @@
+{
+  "id": "irdb-nad-cd-player-133,111",
+  "brand": "NAD",
+  "category": "audioReceiver",
+  "model": "133, 111",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 9
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 13
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 17
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 18
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 19
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 21
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 22
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 23
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 29
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 30
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 111,
+      "function": 31
+    }
+  ]
+}

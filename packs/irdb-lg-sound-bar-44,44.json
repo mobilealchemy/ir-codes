@@ -1,0 +1,128 @@
+{
+  "id": "irdb-lg-sound-bar-44,44",
+  "brand": "LG",
+  "category": "audioReceiver",
+  "model": "44, 44",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeDown",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 22
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 23
+    },
+    {
+      "key": "power",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 30
+    },
+    {
+      "key": "mute",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 31
+    },
+    {
+      "key": "digit1",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 65
+    },
+    {
+      "key": "digit2",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 66
+    },
+    {
+      "key": "digit3",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 67
+    },
+    {
+      "key": "digit4",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 68
+    },
+    {
+      "key": "digit5",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 69
+    },
+    {
+      "key": "digit6",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 70
+    },
+    {
+      "key": "digit7",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 71
+    },
+    {
+      "key": "digit8",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 72
+    },
+    {
+      "key": "digit9",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 73
+    },
+    {
+      "key": "digit0",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 75
+    },
+    {
+      "key": "input",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 138
+    },
+    {
+      "key": "info",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 163
+    },
+    {
+      "key": "sleep",
+      "protocolName": "necx",
+      "device": 44,
+      "subdevice": 44,
+      "function": 194
+    }
+  ]
+}

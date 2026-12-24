@@ -1,0 +1,100 @@
+{
+  "id": "irdb-panasonic-dvd-player-160,28",
+  "brand": "Panasonic",
+  "category": "mediaPlayer",
+  "model": "160, 28",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 10
+    },
+    {
+      "key": "digit1",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 16
+    },
+    {
+      "key": "digit2",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 17
+    },
+    {
+      "key": "digit3",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 18
+    },
+    {
+      "key": "digit4",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 19
+    },
+    {
+      "key": "digit5",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 20
+    },
+    {
+      "key": "digit6",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 21
+    },
+    {
+      "key": "digit7",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 22
+    },
+    {
+      "key": "digit8",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 23
+    },
+    {
+      "key": "digit9",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 24
+    },
+    {
+      "key": "digit0",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 25
+    },
+    {
+      "key": "power",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 61
+    },
+    {
+      "key": "sleep",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 28,
+      "function": 150
+    }
+  ]
+}

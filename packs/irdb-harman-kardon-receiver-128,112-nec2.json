@@ -1,0 +1,86 @@
+{
+  "id": "irdb-harman-kardon-receiver-128,112-nec2",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "128, 112",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 129
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 135
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 136
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 137
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 138
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 139
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 141
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 142
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 157
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 158
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 193
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "irdb-bose-receiver-186,75-nec",
+  "brand": "Bose",
+  "category": "audioReceiver",
+  "model": "186, 75",
+  "version": 1,
+  "codes": [
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 1
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 26
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 48
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 64
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 65
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 66
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 67
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 68
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 69
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 70
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 71
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 72
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 73
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 76
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 85
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 86
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 88
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 93
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 140
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 157
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 204
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 211
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 186,
+      "subdevice": 75,
+      "function": 220
+    }
+  ]
+}

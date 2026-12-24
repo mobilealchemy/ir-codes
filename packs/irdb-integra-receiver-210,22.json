@@ -1,0 +1,23 @@
+{
+  "id": "irdb-integra-receiver-210,22",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 22",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 22,
+      "function": 95
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 22,
+      "function": 140
+    }
+  ]
+}

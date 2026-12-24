@@ -1,0 +1,30 @@
+{
+  "id": "irdb-fedders-air-conditioner-32,-1",
+  "brand": "Fedders",
+  "category": "airConditioner",
+  "model": "32, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "fanSpeedUp",
+      "protocolName": "nec",
+      "device": 32,
+      "subdevice": -1,
+      "function": 26
+    }
+  ]
+}

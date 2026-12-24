@@ -1,0 +1,156 @@
+{
+  "id": "irdb-general-electric-tv-15,-1",
+  "brand": "General Electric",
+  "category": "tv",
+  "model": "15, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "power",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 42
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 57
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 58
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 59
+    },
+    {
+      "key": "info",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "mute",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "input",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 163
+    }
+  ]
+}

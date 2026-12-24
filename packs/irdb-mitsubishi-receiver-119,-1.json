@@ -1,0 +1,44 @@
+{
+  "id": "irdb-mitsubishi-receiver-119,-1",
+  "brand": "Mitsubishi",
+  "category": "audioReceiver",
+  "model": "119, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit0",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "mute",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "cd",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "phono",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 75
+    }
+  ]
+}

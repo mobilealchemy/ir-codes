@@ -1,0 +1,114 @@
+{
+  "id": "irdb-loewe-vcr-144,0",
+  "brand": "Loewe",
+  "category": "mediaPlayer",
+  "model": "144, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 6
+    },
+    {
+      "key": "record",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 10
+    },
+    {
+      "key": "digit1",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 16
+    },
+    {
+      "key": "digit2",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 17
+    },
+    {
+      "key": "digit3",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 18
+    },
+    {
+      "key": "digit4",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 19
+    },
+    {
+      "key": "digit5",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 20
+    },
+    {
+      "key": "digit6",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 21
+    },
+    {
+      "key": "digit7",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 22
+    },
+    {
+      "key": "digit8",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 23
+    },
+    {
+      "key": "digit9",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 24
+    },
+    {
+      "key": "digit0",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 25
+    },
+    {
+      "key": "power",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 61
+    },
+    {
+      "key": "sleep",
+      "protocolName": "panasonic",
+      "device": 144,
+      "subdevice": 0,
+      "function": 180
+    }
+  ]
+}

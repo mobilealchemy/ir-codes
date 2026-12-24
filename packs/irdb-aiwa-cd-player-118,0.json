@@ -1,0 +1,86 @@
+{
+  "id": "irdb-aiwa-cd-player-118,0",
+  "brand": "Aiwa",
+  "category": "audioReceiver",
+  "model": "118, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 10
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "aiwa",
+      "device": 118,
+      "subdevice": 0,
+      "function": 22
+    }
+  ]
+}

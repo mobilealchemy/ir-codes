@@ -1,0 +1,121 @@
+{
+  "id": "irdb-nad-cd-player-42,-1",
+  "brand": "NAD",
+  "category": "audioReceiver",
+  "model": "42, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 42,
+      "subdevice": -1,
+      "function": 29
+    }
+  ]
+}

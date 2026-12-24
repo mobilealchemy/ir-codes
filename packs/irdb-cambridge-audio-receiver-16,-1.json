@@ -1,0 +1,86 @@
+{
+  "id": "irdb-cambridge-audio-receiver-16,-1",
+  "brand": "Cambridge Audio",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "dvd",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "tuner",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "cd",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 86
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 90
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 91
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 92
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 100
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 101
+    }
+  ]
+}

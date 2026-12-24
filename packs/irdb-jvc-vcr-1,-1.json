@@ -1,0 +1,23 @@
+{
+  "id": "irdb-jvc-vcr-1,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "1, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "sony12",
+      "device": 1,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "sony12",
+      "device": 1,
+      "subdevice": -1,
+      "function": 19
+    }
+  ]
+}

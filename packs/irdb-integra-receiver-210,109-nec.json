@@ -1,0 +1,149 @@
+{
+  "id": "irdb-integra-receiver-210,109-nec",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 109",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 0
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 1
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 204
+    }
+  ]
+}

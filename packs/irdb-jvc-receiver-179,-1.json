@@ -1,0 +1,58 @@
+{
+  "id": "irdb-jvc-receiver-179,-1",
+  "brand": "JVC",
+  "category": "audioReceiver",
+  "model": "179, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit7",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 120
+    },
+    {
+      "key": "digit1",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 121
+    },
+    {
+      "key": "digit2",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 122
+    },
+    {
+      "key": "digit3",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 123
+    },
+    {
+      "key": "digit4",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 124
+    },
+    {
+      "key": "digit5",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 125
+    },
+    {
+      "key": "digit6",
+      "protocolName": "jvc",
+      "device": 179,
+      "subdevice": -1,
+      "function": 126
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "irdb-integra-receiver-210,21-nec2",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 21",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 21,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 21,
+      "function": 3
+    }
+  ]
+}

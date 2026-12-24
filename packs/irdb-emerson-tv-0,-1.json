@@ -1,0 +1,93 @@
+{
+  "id": "irdb-emerson-tv-0,-1",
+  "brand": "Emerson",
+  "category": "tv",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 31
+    }
+  ]
+}

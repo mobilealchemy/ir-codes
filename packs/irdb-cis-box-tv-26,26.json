@@ -1,0 +1,93 @@
+{
+  "id": "irdb-cis-box-tv-26,26",
+  "brand": "CIS BOX",
+  "category": "tv",
+  "model": "26, 26",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 1
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 3
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 5
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 7
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 15
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 16
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 26,
+      "function": 17
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "irdb-luxman-receiver-204,-1",
+  "brand": "Luxman",
+  "category": "audioReceiver",
+  "model": "204, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 89
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 91
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 93
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 204,
+      "subdevice": -1,
+      "function": 95
+    }
+  ]
+}

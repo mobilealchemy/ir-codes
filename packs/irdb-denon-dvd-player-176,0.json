@@ -1,0 +1,212 @@
+{
+  "id": "irdb-denon-dvd-player-176,0",
+  "brand": "Denon",
+  "category": "mediaPlayer",
+  "model": "176, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 0
+    },
+    {
+      "key": "eject",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 1
+    },
+    {
+      "key": "pause",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 6
+    },
+    {
+      "key": "play",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 10
+    },
+    {
+      "key": "digit1",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 16
+    },
+    {
+      "key": "digit2",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 17
+    },
+    {
+      "key": "digit3",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 18
+    },
+    {
+      "key": "digit4",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 19
+    },
+    {
+      "key": "digit5",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 20
+    },
+    {
+      "key": "digit6",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 21
+    },
+    {
+      "key": "digit7",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 22
+    },
+    {
+      "key": "digit8",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 23
+    },
+    {
+      "key": "digit9",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 24
+    },
+    {
+      "key": "digit0",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 25
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 51
+    },
+    {
+      "key": "power",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 61
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 62
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 63
+    },
+    {
+      "key": "menu",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 128
+    },
+    {
+      "key": "back",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 129
+    },
+    {
+      "key": "ok",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 130
+    },
+    {
+      "key": "up",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 133
+    },
+    {
+      "key": "down",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 134
+    },
+    {
+      "key": "left",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 135
+    },
+    {
+      "key": "right",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 136
+    },
+    {
+      "key": "repeat",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 140
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 145
+    },
+    {
+      "key": "info",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 146
+    },
+    {
+      "key": "settings",
+      "protocolName": "panasonic",
+      "device": 176,
+      "subdevice": 0,
+      "function": 148
+    }
+  ]
+}

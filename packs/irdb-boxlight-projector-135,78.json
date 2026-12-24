@@ -1,0 +1,23 @@
+{
+  "id": "irdb-boxlight-projector-135,78",
+  "brand": "Boxlight",
+  "category": "projector",
+  "model": "135, 78",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 2
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 13
+    }
+  ]
+}

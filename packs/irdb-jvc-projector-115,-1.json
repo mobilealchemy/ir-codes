@@ -1,0 +1,58 @@
+{
+  "id": "irdb-jvc-projector-115,-1",
+  "brand": "JVC",
+  "category": "projector",
+  "model": "115, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "exit",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "menu",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "ok",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "info",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 116
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "jvc",
+      "device": 115,
+      "subdevice": -1,
+      "function": 119
+    }
+  ]
+}

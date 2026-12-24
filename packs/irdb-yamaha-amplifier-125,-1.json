@@ -1,0 +1,128 @@
+{
+  "id": "irdb-yamaha-amplifier-125,-1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "125, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 135
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 136
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 137
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 141
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 142
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 144
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 145
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 148
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 208
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 209
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 210
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 211
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 212
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 213
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 214
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 215
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 216
+    }
+  ]
+}

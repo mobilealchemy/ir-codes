@@ -1,0 +1,114 @@
+{
+  "id": "irdb-goldstar-vcr-110,-1",
+  "brand": "GoldStar",
+  "category": "mediaPlayer",
+  "model": "110, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 29
+    }
+  ]
+}

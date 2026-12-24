@@ -1,0 +1,72 @@
+{
+  "id": "irdb-yamaha-receiver-125,-1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "125, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 112
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 113
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 114
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 135
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 136
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 137
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 144
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 145
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 125,
+      "subdevice": -1,
+      "function": 147
+    }
+  ]
+}

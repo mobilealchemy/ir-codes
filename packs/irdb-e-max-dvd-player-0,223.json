@@ -1,0 +1,191 @@
+{
+  "id": "irdb-e-max-dvd-player-0,223",
+  "brand": "E Max",
+  "category": "mediaPlayer",
+  "model": "0, 223",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 1
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 3
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 4
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 5
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 6
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 9
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 11
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 13
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 14
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 15
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 17
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 19
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 27
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 29
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 30
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 65
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 66
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 67
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 68
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 69
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 75
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 77
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 78
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 81
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 83
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 223,
+      "function": 84
+    }
+  ]
+}

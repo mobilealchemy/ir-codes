@@ -1,0 +1,37 @@
+{
+  "id": "irdb-architectural-audio-amplifier-132,132",
+  "brand": "Architectural Audio",
+  "category": "audioReceiver",
+  "model": "132, 132",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeDown",
+      "protocolName": "necx",
+      "device": 132,
+      "subdevice": 132,
+      "function": 5
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "necx",
+      "device": 132,
+      "subdevice": 132,
+      "function": 13
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "necx",
+      "device": 132,
+      "subdevice": 132,
+      "function": 28
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "necx",
+      "device": 132,
+      "subdevice": 132,
+      "function": 30
+    }
+  ]
+}

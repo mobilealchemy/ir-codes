@@ -1,0 +1,135 @@
+{
+  "id": "irdb-elmo-camera-128,-1",
+  "brand": "Elmo",
+  "category": "camera",
+  "model": "128, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "home",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 76
+    }
+  ]
+}

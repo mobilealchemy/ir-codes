@@ -1,0 +1,72 @@
+{
+  "id": "irdb-hitachi-tv-80,173",
+  "brand": "Hitachi",
+  "category": "tv",
+  "model": "80, 173",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 1
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 2
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 7
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 19
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 20
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 22
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 23
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 24
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": 173,
+      "function": 26
+    }
+  ]
+}

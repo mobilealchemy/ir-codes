@@ -1,0 +1,23 @@
+{
+  "id": "irdb-hewlett-packard-tv-2,17",
+  "brand": "Hewlett Packard",
+  "category": "tv",
+  "model": "2, 17",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 17,
+      "function": 0
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 17,
+      "function": 1
+    }
+  ]
+}

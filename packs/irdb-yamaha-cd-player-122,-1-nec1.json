@@ -1,0 +1,30 @@
+{
+  "id": "irdb-yamaha-cd-player-122,-1-nec1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "122, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 9
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "irdb-lexicon-receiver-130,11",
+  "brand": "Lexicon",
+  "category": "audioReceiver",
+  "model": "130, 11",
+  "version": 1,
+  "codes": [
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 1
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 8
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 9
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 10
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 21
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 22
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 23
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 29
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 43
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 48
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 49
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 50
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 51
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 52
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 53
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 54
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 55
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 56
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 57
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 154
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 11,
+      "function": 155
+    }
+  ]
+}

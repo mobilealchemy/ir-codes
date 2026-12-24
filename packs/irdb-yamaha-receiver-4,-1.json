@@ -1,0 +1,142 @@
+{
+  "id": "irdb-yamaha-receiver-4,-1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "info",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 84
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 92
+    },
+    {
+      "key": "back",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 131
+    }
+  ]
+}

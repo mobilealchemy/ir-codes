@@ -1,0 +1,170 @@
+{
+  "id": "irdb-jvc-vcr-83,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "83, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "power",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "play",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "pause",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "right",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "left",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "down",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "up",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit1",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit2",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit3",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "digit4",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "digit5",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit6",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "digit7",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit8",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit9",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "digit0",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "menu",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "ok",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "record",
+      "protocolName": "jvc",
+      "device": 83,
+      "subdevice": -1,
+      "function": 204
+    }
+  ]
+}

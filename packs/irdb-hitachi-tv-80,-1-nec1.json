@@ -1,0 +1,261 @@
+{
+  "id": "irdb-hitachi-tv-80,-1-nec1",
+  "brand": "Hitachi",
+  "category": "tv",
+  "model": "80, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "guide",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 62
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 71
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 83
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 94
+    },
+    {
+      "key": "freeze",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 97
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 97
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 100
+    }
+  ]
+}

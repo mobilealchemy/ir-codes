@@ -1,0 +1,37 @@
+{
+  "id": "irdb-denon-receiver-12,-1",
+  "brand": "Denon",
+  "category": "audioReceiver",
+  "model": "12, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeDown",
+      "protocolName": "denon",
+      "device": 12,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "denon",
+      "device": 12,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "denon",
+      "device": 12,
+      "subdevice": -1,
+      "function": 104
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "denon",
+      "device": 12,
+      "subdevice": -1,
+      "function": 122
+    }
+  ]
+}

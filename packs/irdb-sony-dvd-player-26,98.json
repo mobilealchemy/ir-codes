@@ -1,0 +1,44 @@
+{
+  "id": "irdb-sony-dvd-player-26,98",
+  "brand": "Sony",
+  "category": "mediaPlayer",
+  "model": "26, 98",
+  "version": 1,
+  "codes": [
+    {
+      "key": "audioTrack",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 98,
+      "function": 32
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 98,
+      "function": 34
+    },
+    {
+      "key": "dvd",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 98,
+      "function": 65
+    },
+    {
+      "key": "cd",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 98,
+      "function": 66
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 98,
+      "function": 121
+    }
+  ]
+}

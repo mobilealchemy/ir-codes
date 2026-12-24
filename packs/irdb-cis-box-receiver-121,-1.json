@@ -1,0 +1,44 @@
+{
+  "id": "irdb-cis-box-receiver-121,-1",
+  "brand": "CIS BOX",
+  "category": "audioReceiver",
+  "model": "121, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "sony15",
+      "device": 121,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "mute",
+      "protocolName": "sony15",
+      "device": 121,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "tuner",
+      "protocolName": "sony15",
+      "device": 121,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "cd",
+      "protocolName": "sony15",
+      "device": 121,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "dvd",
+      "protocolName": "sony15",
+      "device": 121,
+      "subdevice": -1,
+      "function": 125
+    }
+  ]
+}

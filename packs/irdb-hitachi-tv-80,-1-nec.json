@@ -1,0 +1,86 @@
+{
+  "id": "irdb-hitachi-tv-80,-1-nec",
+  "brand": "Hitachi",
+  "category": "tv",
+  "model": "80, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 31
+    }
+  ]
+}

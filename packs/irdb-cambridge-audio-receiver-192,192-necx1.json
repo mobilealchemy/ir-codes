@@ -1,0 +1,58 @@
+{
+  "id": "irdb-cambridge-audio-receiver-192,192-necx1",
+  "brand": "Cambridge Audio",
+  "category": "audioReceiver",
+  "model": "192, 192",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 3
+    },
+    {
+      "key": "info",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 4
+    },
+    {
+      "key": "power",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 12
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 30
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 31
+    },
+    {
+      "key": "ok",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 33
+    },
+    {
+      "key": "dvd",
+      "protocolName": "necx",
+      "device": 192,
+      "subdevice": 192,
+      "function": 34
+    }
+  ]
+}

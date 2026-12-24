@@ -1,0 +1,114 @@
+{
+  "id": "irdb-rega-receiver-110,-1",
+  "brand": "Rega",
+  "category": "audioReceiver",
+  "model": "110, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "playPause",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 110,
+      "subdevice": -1,
+      "function": 31
+    }
+  ]
+}

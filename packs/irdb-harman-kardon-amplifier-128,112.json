@@ -1,0 +1,51 @@
+{
+  "id": "irdb-harman-kardon-amplifier-128,112",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "128, 112",
+  "version": 1,
+  "codes": [
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 193
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 196
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 199
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 200
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 204
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 208
+    }
+  ]
+}

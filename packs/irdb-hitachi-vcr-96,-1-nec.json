@@ -1,0 +1,23 @@
+{
+  "id": "irdb-hitachi-vcr-96,-1-nec",
+  "brand": "Hitachi",
+  "category": "mediaPlayer",
+  "model": "96, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": -1,
+      "function": 30
+    }
+  ]
+}

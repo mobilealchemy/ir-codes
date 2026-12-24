@@ -1,0 +1,23 @@
+{
+  "id": "irdb-kenwood-amplifier-184,1",
+  "brand": "Kenwood",
+  "category": "audioReceiver",
+  "model": "184, 1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 94
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 212
+    }
+  ]
+}

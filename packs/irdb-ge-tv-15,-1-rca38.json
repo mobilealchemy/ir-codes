@@ -1,0 +1,142 @@
+{
+  "id": "irdb-ge-tv-15,-1-rca38",
+  "brand": "GE",
+  "category": "tv",
+  "model": "15, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 42
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 57
+    },
+    {
+      "key": "info",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "mute",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "menu",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "input",
+      "protocolName": "rca-38",
+      "device": 15,
+      "subdevice": -1,
+      "function": 163
+    }
+  ]
+}

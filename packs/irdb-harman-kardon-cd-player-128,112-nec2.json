@@ -1,0 +1,128 @@
+{
+  "id": "irdb-harman-kardon-cd-player-128,112-nec2",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "128, 112",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 0
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 3
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 10
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 24
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 25
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 29
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 64
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 77
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 88
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 89
+    }
+  ]
+}

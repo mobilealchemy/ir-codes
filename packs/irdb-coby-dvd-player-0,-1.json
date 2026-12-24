@@ -1,0 +1,86 @@
+{
+  "id": "irdb-coby-dvd-player-0,-1",
+  "brand": "Coby",
+  "category": "mediaPlayer",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 91
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 95
+    }
+  ]
+}

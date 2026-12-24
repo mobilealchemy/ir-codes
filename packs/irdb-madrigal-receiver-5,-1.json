@@ -1,0 +1,72 @@
+{
+  "id": "irdb-madrigal-receiver-5,-1",
+  "brand": "Madrigal",
+  "category": "audioReceiver",
+  "model": "5, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "mute",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "menu",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "ok",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "info",
+      "protocolName": "recs80",
+      "device": 5,
+      "subdevice": -1,
+      "function": 32
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "irdb-jvc-tv-3,-1",
+  "brand": "JVC",
+  "category": "tv",
+  "model": "3, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "back",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "ok",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "tuner",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "input",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "power",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "down",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "up",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "mute",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "right",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "left",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "digit0",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit1",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit2",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit3",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "digit4",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "digit5",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit6",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "digit7",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit8",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit9",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 66
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 90
+    },
+    {
+      "key": "menu",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 122
+    },
+    {
+      "key": "freeze",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 147
+    },
+    {
+      "key": "exit",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 230
+    }
+  ]
+}

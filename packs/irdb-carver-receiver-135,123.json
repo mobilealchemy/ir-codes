@@ -1,0 +1,58 @@
+{
+  "id": "irdb-carver-receiver-135,123",
+  "brand": "Carver",
+  "category": "audioReceiver",
+  "model": "135, 123",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 64
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 66
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 67
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 82
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 83
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 85
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 91
+    }
+  ]
+}

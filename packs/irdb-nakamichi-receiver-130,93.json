@@ -1,0 +1,72 @@
+{
+  "id": "irdb-nakamichi-receiver-130,93",
+  "brand": "Nakamichi",
+  "category": "audioReceiver",
+  "model": "130, 93",
+  "version": 1,
+  "codes": [
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 0
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 3
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 4
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 5
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 8
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 12
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 16
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 30
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 93,
+      "function": 66
+    }
+  ]
+}

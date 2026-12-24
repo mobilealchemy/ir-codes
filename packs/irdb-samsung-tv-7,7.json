@@ -1,0 +1,177 @@
+{
+  "id": "irdb-samsung-tv-7,7",
+  "brand": "Samsung",
+  "category": "tv",
+  "model": "7, 7",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 1
+    },
+    {
+      "key": "power",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 2
+    },
+    {
+      "key": "digit1",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 4
+    },
+    {
+      "key": "digit2",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 5
+    },
+    {
+      "key": "digit3",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 6
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 7
+    },
+    {
+      "key": "digit4",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 8
+    },
+    {
+      "key": "digit5",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 9
+    },
+    {
+      "key": "digit6",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 10
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 11
+    },
+    {
+      "key": "digit7",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 12
+    },
+    {
+      "key": "digit8",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 13
+    },
+    {
+      "key": "digit9",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 14
+    },
+    {
+      "key": "mute",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 15
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 16
+    },
+    {
+      "key": "digit0",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 17
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 18
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 19
+    },
+    {
+      "key": "menu",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 26
+    },
+    {
+      "key": "info",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 31
+    },
+    {
+      "key": "exit",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 45
+    },
+    {
+      "key": "guide",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 79
+    },
+    {
+      "key": "back",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 88
+    },
+    {
+      "key": "ok",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 104
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "irdb-harman-kardon-receiver-128,112-nec",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "128, 112",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 157
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 193
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 196
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 112,
+      "function": 219
+    }
+  ]
+}

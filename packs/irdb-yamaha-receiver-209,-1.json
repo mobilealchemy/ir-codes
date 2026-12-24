@@ -1,0 +1,65 @@
+{
+  "id": "irdb-yamaha-receiver-209,-1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "209, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 21
+    }
+  ]
+}

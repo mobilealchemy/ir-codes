@@ -1,0 +1,44 @@
+{
+  "id": "irdb-harman-kardon-receiver-132,66",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "132, 66",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 66,
+      "function": 25
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 66,
+      "function": 31
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 66,
+      "function": 80
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 66,
+      "function": 81
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 66,
+      "function": 88
+    }
+  ]
+}

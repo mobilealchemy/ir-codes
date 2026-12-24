@@ -1,0 +1,93 @@
+{
+  "id": "irdb-integra-receiver-210,2-nec1",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 2",
+  "version": 1,
+  "codes": [
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 93
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 158
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 213
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 214
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 215
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 216
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 217
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 218
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 219
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 220
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 221
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 2,
+      "function": 222
+    }
+  ]
+}

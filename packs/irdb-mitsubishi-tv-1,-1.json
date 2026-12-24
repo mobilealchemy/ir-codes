@@ -1,0 +1,142 @@
+{
+  "id": "irdb-mitsubishi-tv-1,-1",
+  "brand": "Mitsubishi",
+  "category": "tv",
+  "model": "1, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "input",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "power",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "mute",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "info",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "menu",
+      "protocolName": "sharp",
+      "device": 1,
+      "subdevice": -1,
+      "function": 32
+    }
+  ]
+}

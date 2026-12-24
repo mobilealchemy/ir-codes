@@ -1,0 +1,93 @@
+{
+  "id": "irdb-benq-projector-48,-1-nec1",
+  "brand": "BenQ",
+  "category": "projector",
+  "model": "48, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "freeze",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 66
+    }
+  ]
+}

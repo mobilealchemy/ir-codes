@@ -1,0 +1,149 @@
+{
+  "id": "irdb-symphonic-tv-41,-1",
+  "brand": "Symphonic",
+  "category": "tv",
+  "model": "41, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelDown",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "sleep",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "info",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit1",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "power",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit2",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit3",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit4",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "digit5",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "digit6",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit7",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "digit8",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit9",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit0",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "ok",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "menu",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "mute",
+      "protocolName": "emerson",
+      "device": 41,
+      "subdevice": -1,
+      "function": 51
+    }
+  ]
+}

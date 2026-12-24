@@ -1,0 +1,79 @@
+{
+  "id": "irdb-marantz-projector-0,-1",
+  "brand": "Marantz",
+  "category": "projector",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 43
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "exit",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "input",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 116
+    }
+  ]
+}

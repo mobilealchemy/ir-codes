@@ -1,0 +1,156 @@
+{
+  "id": "irdb-magnavox-dvd-player-4,-1",
+  "brand": "Magnavox",
+  "category": "mediaPlayer",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "info",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "next",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "previous",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 247
+    }
+  ]
+}

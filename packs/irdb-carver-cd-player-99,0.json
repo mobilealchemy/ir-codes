@@ -1,0 +1,100 @@
+{
+  "id": "irdb-carver-cd-player-99,0",
+  "brand": "Carver",
+  "category": "audioReceiver",
+  "model": "99, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "shuffle",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 5
+    },
+    {
+      "key": "eject",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 6
+    },
+    {
+      "key": "digit9",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 11
+    },
+    {
+      "key": "digit3",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 13
+    },
+    {
+      "key": "digit0",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 14
+    },
+    {
+      "key": "digit1",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 15
+    },
+    {
+      "key": "digit7",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 16
+    },
+    {
+      "key": "digit4",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 17
+    },
+    {
+      "key": "digit8",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 19
+    },
+    {
+      "key": "digit2",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 22
+    },
+    {
+      "key": "digit6",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 23
+    },
+    {
+      "key": "digit5",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 24
+    },
+    {
+      "key": "info",
+      "protocolName": "aiwa",
+      "device": 99,
+      "subdevice": 0,
+      "function": 26
+    }
+  ]
+}

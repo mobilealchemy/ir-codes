@@ -1,0 +1,86 @@
+{
+  "id": "irdb-adcom-receiver-81,0",
+  "brand": "Adcom",
+  "category": "audioReceiver",
+  "model": "81, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 4
+    },
+    {
+      "key": "digit2",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 5
+    },
+    {
+      "key": "digit3",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 6
+    },
+    {
+      "key": "digit4",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 7
+    },
+    {
+      "key": "digit5",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 8
+    },
+    {
+      "key": "digit6",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 9
+    },
+    {
+      "key": "digit7",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 10
+    },
+    {
+      "key": "digit8",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 11
+    },
+    {
+      "key": "cd",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 13
+    },
+    {
+      "key": "tuner",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 17
+    },
+    {
+      "key": "pause",
+      "protocolName": "aiwa",
+      "device": 81,
+      "subdevice": 0,
+      "function": 19
+    }
+  ]
+}

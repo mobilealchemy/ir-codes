@@ -1,0 +1,23 @@
+{
+  "id": "irdb-lg-tv-4,-1-nec",
+  "brand": "LG",
+  "category": "tv",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 196
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 197
+    }
+  ]
+}

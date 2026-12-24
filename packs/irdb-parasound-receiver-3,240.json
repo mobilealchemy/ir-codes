@@ -1,0 +1,128 @@
+{
+  "id": "irdb-parasound-receiver-3,240",
+  "brand": "Parasound",
+  "category": "audioReceiver",
+  "model": "3, 240",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 135
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 141
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 142
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 143
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 145
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 146
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 150
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 192
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 207
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 216
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 217
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 218
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 219
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 220
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 221
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 222
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 3,
+      "subdevice": 240,
+      "function": 223
+    }
+  ]
+}

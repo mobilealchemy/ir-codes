@@ -1,0 +1,44 @@
+{
+  "id": "irdb-sony-tv-164,-1",
+  "brand": "Sony",
+  "category": "tv",
+  "model": "164, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "subtitle",
+      "protocolName": "sony15",
+      "device": 164,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "sony15",
+      "device": 164,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "freeze",
+      "protocolName": "sony15",
+      "device": 164,
+      "subdevice": -1,
+      "function": 96
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "sony15",
+      "device": 164,
+      "subdevice": -1,
+      "function": 119
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "sony15",
+      "device": 164,
+      "subdevice": -1,
+      "function": 124
+    }
+  ]
+}

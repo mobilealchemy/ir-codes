@@ -1,0 +1,23 @@
+{
+  "id": "irdb-onkyo-cd-player-210,109-nec2",
+  "brand": "Onkyo",
+  "category": "audioReceiver",
+  "model": "210, 109",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 109,
+      "function": 3
+    }
+  ]
+}

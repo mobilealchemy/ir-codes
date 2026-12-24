@@ -1,0 +1,114 @@
+{
+  "id": "irdb-classe-audio-cd-player-134,97",
+  "brand": "Classe Audio",
+  "category": "audioReceiver",
+  "model": "134, 97",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 8
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 9
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 10
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 14
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 15
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 16
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 17
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 18
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 19
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 20
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 21
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 23
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 24
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "irdb-carver-cd-player-60,-1",
+  "brand": "Carver",
+  "category": "audioReceiver",
+  "model": "60, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 60,
+      "subdevice": -1,
+      "function": 25
+    }
+  ]
+}

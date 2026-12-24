@@ -1,0 +1,23 @@
+{
+  "id": "irdb-marantz-vcr-134,97",
+  "brand": "Marantz",
+  "category": "mediaPlayer",
+  "model": "134, 97",
+  "version": 1,
+  "codes": [
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 19
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 134,
+      "subdevice": 97,
+      "function": 24
+    }
+  ]
+}

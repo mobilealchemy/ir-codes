@@ -1,0 +1,51 @@
+{
+  "id": "irdb-marantz-receiver-4,-1",
+  "brand": "Marantz",
+  "category": "audioReceiver",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 44
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "dvd",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rc6",
+      "device": 4,
+      "subdevice": -1,
+      "function": 75
+    }
+  ]
+}

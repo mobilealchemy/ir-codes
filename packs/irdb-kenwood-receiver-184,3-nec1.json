@@ -1,0 +1,30 @@
+{
+  "id": "irdb-kenwood-receiver-184,3-nec1",
+  "brand": "Kenwood",
+  "category": "audioReceiver",
+  "model": "184, 3",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 3,
+      "function": 6
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 3,
+      "function": 25
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 3,
+      "function": 128
+    }
+  ]
+}

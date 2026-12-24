@@ -1,0 +1,58 @@
+{
+  "id": "irdb-proton-tv-17,-1",
+  "brand": "Proton",
+  "category": "tv",
+  "model": "17, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "power",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "mute",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "input",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "info",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "ok",
+      "protocolName": "proton",
+      "device": 17,
+      "subdevice": -1,
+      "function": 158
+    }
+  ]
+}

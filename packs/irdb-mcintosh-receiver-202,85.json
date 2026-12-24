@@ -1,0 +1,128 @@
+{
+  "id": "irdb-mcintosh-receiver-202,85",
+  "brand": "McIntosh",
+  "category": "audioReceiver",
+  "model": "202, 85",
+  "version": 1,
+  "codes": [
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 2
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 3
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 17
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 18
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 64
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 70
+    },
+    {
+      "key": "home",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 72
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 80
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 81
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 82
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 83
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 84
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 85
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 86
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 87
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 88
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 85,
+      "function": 89
+    }
+  ]
+}

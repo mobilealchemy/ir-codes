@@ -1,0 +1,205 @@
+{
+  "id": "irdb-denon-cd-player-8,-1",
+  "brand": "Denon",
+  "category": "audioReceiver",
+  "model": "8, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "down",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "digit0",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "digit1",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 66
+    },
+    {
+      "key": "digit2",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "digit3",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "digit4",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "digit5",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "digit6",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 71
+    },
+    {
+      "key": "digit7",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "digit8",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "digit9",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 79
+    },
+    {
+      "key": "eject",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "repeat",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 84
+    },
+    {
+      "key": "next",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 88
+    },
+    {
+      "key": "play",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 92
+    },
+    {
+      "key": "pause",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 93
+    },
+    {
+      "key": "stop",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 94
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 106
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 109
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 115
+    },
+    {
+      "key": "info",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 117
+    },
+    {
+      "key": "ok",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 122
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 125
+    },
+    {
+      "key": "up",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 127
+    },
+    {
+      "key": "left",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 253
+    },
+    {
+      "key": "right",
+      "protocolName": "denon",
+      "device": 8,
+      "subdevice": -1,
+      "function": 254
+    }
+  ]
+}

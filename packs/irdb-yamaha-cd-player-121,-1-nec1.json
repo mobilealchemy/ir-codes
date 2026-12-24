@@ -1,0 +1,156 @@
+{
+  "id": "irdb-yamaha-cd-player-121,-1-nec1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "121, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 86
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 126
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 127
+    }
+  ]
+}

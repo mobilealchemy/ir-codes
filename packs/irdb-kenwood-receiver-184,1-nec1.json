@@ -1,0 +1,51 @@
+{
+  "id": "irdb-kenwood-receiver-184,1-nec1",
+  "brand": "Kenwood",
+  "category": "audioReceiver",
+  "model": "184, 1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 6
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 7
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 24
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 24
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 87
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": 1,
+      "function": 204
+    }
+  ]
+}

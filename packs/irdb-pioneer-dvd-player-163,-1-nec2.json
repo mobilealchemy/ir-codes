@@ -1,0 +1,205 @@
+{
+  "id": "irdb-pioneer-dvd-player-163,-1-nec2",
+  "brand": "Pioneer",
+  "category": "mediaPlayer",
+  "model": "163, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 152
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 154
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 156
+    },
+    {
+      "key": "previous",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 157
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 158
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 163,
+      "subdevice": -1,
+      "function": 159
+    }
+  ]
+}

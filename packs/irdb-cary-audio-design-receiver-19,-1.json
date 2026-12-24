@@ -1,0 +1,121 @@
+{
+  "id": "irdb-cary-audio-design-receiver-19,-1",
+  "brand": "Cary Audio Design",
+  "category": "audioReceiver",
+  "model": "19, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 84
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 98
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 99
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 100
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 101
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 102
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 115
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 116
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 117
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 121
+    },
+    {
+      "key": "exit",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 126
+    }
+  ]
+}

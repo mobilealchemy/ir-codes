@@ -1,0 +1,121 @@
+{
+  "id": "irdb-sharp-vcr-3,-1",
+  "brand": "Sharp",
+  "category": "mediaPlayer",
+  "model": "3, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "power",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "play",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "pause",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "stop",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "record",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "info",
+      "protocolName": "sharp",
+      "device": 3,
+      "subdevice": -1,
+      "function": 140
+    }
+  ]
+}

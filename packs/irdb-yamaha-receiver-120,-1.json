@@ -1,0 +1,121 @@
+{
+  "id": "irdb-yamaha-receiver-120,-1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "120, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "playPause",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 79
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 94
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 156
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 192
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 193
+    }
+  ]
+}

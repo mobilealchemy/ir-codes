@@ -1,0 +1,142 @@
+{
+  "id": "irdb-nakamichi-dvd-player-92,162",
+  "brand": "Nakamichi",
+  "category": "mediaPlayer",
+  "model": "92, 162",
+  "version": 1,
+  "codes": [
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 0
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 16
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 19
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 24
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 27
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 29
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 64
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 65
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 66
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 67
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 68
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 69
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 70
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 71
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 72
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 73
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 75
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 78
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": 162,
+      "function": 80
+    }
+  ]
+}

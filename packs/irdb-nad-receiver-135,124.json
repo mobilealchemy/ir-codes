@@ -1,0 +1,114 @@
+{
+  "id": "irdb-nad-receiver-135,124",
+  "brand": "NAD",
+  "category": "audioReceiver",
+  "model": "135, 124",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 38
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 50
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 128
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 133
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 136
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 138
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 139
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 140
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 142
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 143
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 146
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 147
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 148
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 150
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 204
+    }
+  ]
+}

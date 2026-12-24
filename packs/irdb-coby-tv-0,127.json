@@ -1,0 +1,184 @@
+{
+  "id": "irdb-coby-tv-0,127",
+  "brand": "Coby",
+  "category": "tv",
+  "model": "0, 127",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 2
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 6
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 7
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 10
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 11
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 14
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 15
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 18
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 19
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 22
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 23
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 26
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 27
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 30
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 31
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 76
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 77
+    },
+    {
+      "key": "guide",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 79
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 80
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 84
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 87
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 89
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 90
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 92
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 127,
+      "function": 95
+    }
+  ]
+}

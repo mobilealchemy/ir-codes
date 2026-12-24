@@ -1,0 +1,30 @@
+{
+  "id": "irdb-mitsubishi-vcr-119,-1",
+  "brand": "Mitsubishi",
+  "category": "mediaPlayer",
+  "model": "119, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 42
+    },
+    {
+      "key": "mute",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 50
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "irdb-denon-cd-player-168,-1",
+  "brand": "Denon",
+  "category": "audioReceiver",
+  "model": "168, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "pause",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "eject",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "power",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "info",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "pioneer",
+      "device": 168,
+      "subdevice": -1,
+      "function": 94
+    }
+  ]
+}

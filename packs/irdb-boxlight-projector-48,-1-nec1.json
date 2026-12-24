@@ -1,0 +1,51 @@
+{
+  "id": "irdb-boxlight-projector-48,-1-nec1",
+  "brand": "Boxlight",
+  "category": "projector",
+  "model": "48, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "freeze",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "focusIn",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "focusOut",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "keystoneUp",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 142
+    },
+    {
+      "key": "keystoneDown",
+      "protocolName": "nec",
+      "device": 48,
+      "subdevice": -1,
+      "function": 143
+    }
+  ]
+}

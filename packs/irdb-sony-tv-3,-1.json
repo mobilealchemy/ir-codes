@@ -1,0 +1,44 @@
+{
+  "id": "irdb-sony-tv-3,-1",
+  "brand": "Sony",
+  "category": "tv",
+  "model": "3, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "red",
+      "protocolName": "sony12",
+      "device": 3,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "green",
+      "protocolName": "sony12",
+      "device": 3,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "yellow",
+      "protocolName": "sony12",
+      "device": 3,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "blue",
+      "protocolName": "sony12",
+      "device": 3,
+      "subdevice": -1,
+      "function": 79
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "sony12",
+      "device": 3,
+      "subdevice": -1,
+      "function": 79
+    }
+  ]
+}

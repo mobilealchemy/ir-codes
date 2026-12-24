@@ -1,0 +1,107 @@
+{
+  "id": "irdb-akai-cd-player-141,-1",
+  "brand": "Akai",
+  "category": "audioReceiver",
+  "model": "141, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 141,
+      "subdevice": -1,
+      "function": 31
+    }
+  ]
+}

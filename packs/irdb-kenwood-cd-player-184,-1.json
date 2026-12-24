@@ -1,0 +1,30 @@
+{
+  "id": "irdb-kenwood-cd-player-184,-1",
+  "brand": "Kenwood",
+  "category": "audioReceiver",
+  "model": "184, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": -1,
+      "function": 201
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": -1,
+      "function": 203
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 184,
+      "subdevice": -1,
+      "function": 203
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "irdb-intervideo-vcr-49,-1",
+  "brand": "Intervideo",
+  "category": "mediaPlayer",
+  "model": "49, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 49,
+      "subdevice": -1,
+      "function": 91
+    }
+  ]
+}

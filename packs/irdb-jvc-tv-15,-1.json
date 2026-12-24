@@ -1,0 +1,23 @@
+{
+  "id": "irdb-jvc-tv-15,-1",
+  "brand": "JVC",
+  "category": "tv",
+  "model": "15, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "ok",
+      "protocolName": "jvc",
+      "device": 15,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "guide",
+      "protocolName": "jvc",
+      "device": 15,
+      "subdevice": -1,
+      "function": 125
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "irdb-microsoft-dvd-player-5,-1",
+  "brand": "Microsoft",
+  "category": "mediaPlayer",
+  "model": "5, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "pause",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "stop",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "back",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "info",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 42
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "down",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 88
+    },
+    {
+      "key": "up",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 89
+    }
+  ]
+}

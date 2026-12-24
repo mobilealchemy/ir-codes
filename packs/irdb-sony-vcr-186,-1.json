@@ -1,0 +1,86 @@
+{
+  "id": "irdb-sony-vcr-186,-1",
+  "brand": "Sony",
+  "category": "mediaPlayer",
+  "model": "186, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "exit",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "guide",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "pageDown",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "pageUp",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "pause",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "up",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "stop",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "play",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "ok",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "tuner",
+      "protocolName": "sony15",
+      "device": 186,
+      "subdevice": -1,
+      "function": 67
+    }
+  ]
+}

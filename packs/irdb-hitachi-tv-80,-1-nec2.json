@@ -1,0 +1,30 @@
+{
+  "id": "irdb-hitachi-tv-80,-1-nec2",
+  "brand": "Hitachi",
+  "category": "tv",
+  "model": "80, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 192
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 208
+    }
+  ]
+}

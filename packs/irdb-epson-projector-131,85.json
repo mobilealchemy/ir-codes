@@ -1,0 +1,100 @@
+{
+  "id": "irdb-epson-projector-131,85",
+  "brand": "Epson",
+  "category": "projector",
+  "model": "131, 85",
+  "version": 1,
+  "codes": [
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 133
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 138
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 144
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 144
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 145
+    },
+    {
+      "key": "freeze",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 146
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 152
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 153
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 154
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 176
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 177
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 178
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 85,
+      "function": 179
+    }
+  ]
+}

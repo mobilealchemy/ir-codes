@@ -1,0 +1,128 @@
+{
+  "id": "irdb-loewe-dvd-player-45,45",
+  "brand": "Loewe",
+  "category": "mediaPlayer",
+  "model": "45, 45",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 48
+    },
+    {
+      "key": "play",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 49
+    },
+    {
+      "key": "record",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 54
+    },
+    {
+      "key": "info",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 58
+    },
+    {
+      "key": "digit1",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 59
+    },
+    {
+      "key": "digit2",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 60
+    },
+    {
+      "key": "digit3",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 61
+    },
+    {
+      "key": "digit4",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 62
+    },
+    {
+      "key": "digit5",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 63
+    },
+    {
+      "key": "digit6",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 64
+    },
+    {
+      "key": "digit7",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 65
+    },
+    {
+      "key": "digit8",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 66
+    },
+    {
+      "key": "digit9",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 67
+    },
+    {
+      "key": "digit0",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 68
+    },
+    {
+      "key": "repeat",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 83
+    },
+    {
+      "key": "menu",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 86
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "necx",
+      "device": 45,
+      "subdevice": 45,
+      "function": 100
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "irdb-cis-box-receiver-25,11",
+  "brand": "CIS BOX",
+  "category": "audioReceiver",
+  "model": "25, 11",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 11,
+      "function": 33
+    },
+    {
+      "key": "cd",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 11,
+      "function": 37
+    }
+  ]
+}

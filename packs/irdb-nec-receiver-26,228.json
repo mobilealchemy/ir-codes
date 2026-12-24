@@ -1,0 +1,30 @@
+{
+  "id": "irdb-nec-receiver-26,228",
+  "brand": "NEC",
+  "category": "audioReceiver",
+  "model": "26, 228",
+  "version": 1,
+  "codes": [
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 228,
+      "function": 83
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 228,
+      "function": 84
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 228,
+      "function": 95
+    }
+  ]
+}

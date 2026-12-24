@@ -1,0 +1,261 @@
+{
+  "id": "irdb-yamaha-dvd-player-124,-1",
+  "brand": "Yamaha",
+  "category": "mediaPlayer",
+  "model": "124, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 129
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 130
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 131
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 133
+    },
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 134
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 135
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 147
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 148
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 150
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 151
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 152
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 154
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 155
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 156
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 161
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 163
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 166
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 170
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 172
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 173
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 177
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 178
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 179
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 180
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 181
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 182
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 184
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 215
+    },
+    {
+      "key": "pageDown",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 222
+    },
+    {
+      "key": "pageUp",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 223
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 228
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 246
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 247
+    }
+  ]
+}

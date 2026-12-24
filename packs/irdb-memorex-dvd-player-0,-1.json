@@ -1,0 +1,135 @@
+{
+  "id": "irdb-memorex-dvd-player-0,-1",
+  "brand": "Memorex",
+  "category": "mediaPlayer",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 129
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 130
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 131
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 140
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 141
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 143
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 145
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 147
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 147
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 192
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 193
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 197
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 198
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 201
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 205
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 211
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 215
+    }
+  ]
+}

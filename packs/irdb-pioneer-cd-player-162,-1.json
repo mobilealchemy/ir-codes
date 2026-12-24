@@ -1,0 +1,72 @@
+{
+  "id": "irdb-pioneer-cd-player-162,-1",
+  "brand": "Pioneer",
+  "category": "audioReceiver",
+  "model": "162, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fastForward",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "rewind",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "next",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "previous",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "stop",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "play",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "pause",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "power",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "pioneer",
+      "device": 162,
+      "subdevice": -1,
+      "function": 74
+    }
+  ]
+}

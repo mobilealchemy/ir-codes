@@ -1,0 +1,219 @@
+{
+  "id": "irdb-vivax-tv-2,-1",
+  "brand": "Vivax",
+  "category": "tv",
+  "model": "2, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "guide",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 57
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 2,
+      "subdevice": -1,
+      "function": 98
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "irdb-jbl-receiver-64,47",
+  "brand": "JBL",
+  "category": "audioReceiver",
+  "model": "64, 47",
+  "version": 1,
+  "codes": [
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 1
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 10
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 11
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 12
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 13
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 15
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 26
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 64,
+      "subdevice": 47,
+      "function": 27
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "irdb-yamaha-receiver-122,-1-nec2",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "122, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 96
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 97
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 98
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 99
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 100
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 101
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 102
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 103
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 104
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 105
+    }
+  ]
+}

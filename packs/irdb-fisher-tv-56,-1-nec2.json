@@ -1,0 +1,37 @@
+{
+  "id": "irdb-fisher-tv-56,-1-nec2",
+  "brand": "Fisher",
+  "category": "tv",
+  "model": "56, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 56,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 56,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 56,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 56,
+      "subdevice": -1,
+      "function": 18
+    }
+  ]
+}

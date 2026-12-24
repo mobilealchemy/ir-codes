@@ -1,0 +1,142 @@
+{
+  "id": "irdb-proton-tv-3,-1",
+  "brand": "Proton",
+  "category": "tv",
+  "model": "3, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "sleep",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "ok",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit1",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit2",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit3",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit4",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit5",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit6",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "digit7",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit8",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit9",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "digit0",
+      "protocolName": "proton",
+      "device": 3,
+      "subdevice": -1,
+      "function": 31
+    }
+  ]
+}

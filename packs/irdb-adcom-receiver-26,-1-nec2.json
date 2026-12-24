@@ -1,0 +1,142 @@
+{
+  "id": "irdb-adcom-receiver-26,-1-nec2",
+  "brand": "Adcom",
+  "category": "audioReceiver",
+  "model": "26, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 128
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 129
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 130
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 136
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 137
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 138
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 144
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 145
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 146
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 147
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 147
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 149
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 150
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 151
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 152
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 198
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 209
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 213
+    }
+  ]
+}

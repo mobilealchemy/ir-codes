@@ -1,0 +1,100 @@
+{
+  "id": "irdb-nakamichi-cd-player-103,-1",
+  "brand": "Nakamichi",
+  "category": "audioReceiver",
+  "model": "103, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 196
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 206
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 207
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 208
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 209
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 210
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 211
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 212
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 213
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 214
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 215
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 103,
+      "subdevice": -1,
+      "function": 219
+    }
+  ]
+}

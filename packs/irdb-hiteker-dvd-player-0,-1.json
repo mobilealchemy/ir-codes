@@ -1,0 +1,142 @@
+{
+  "id": "irdb-hiteker-dvd-player-0,-1",
+  "brand": "Hiteker",
+  "category": "mediaPlayer",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 89
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 95
+    }
+  ]
+}

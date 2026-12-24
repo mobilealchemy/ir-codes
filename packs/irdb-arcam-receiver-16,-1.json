@@ -1,0 +1,163 @@
+{
+  "id": "irdb-arcam-receiver-16,-1",
+  "brand": "Arcam",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "tuner",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "dvd",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "tape",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "cd",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "home",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 43
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 86
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 123
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 124
+    }
+  ]
+}

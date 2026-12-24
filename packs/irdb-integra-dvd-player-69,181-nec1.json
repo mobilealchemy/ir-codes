@@ -1,0 +1,177 @@
+{
+  "id": "irdb-integra-dvd-player-69,181-nec1",
+  "brand": "Integra",
+  "category": "mediaPlayer",
+  "model": "69, 181",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 10
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 18
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 19
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 20
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 21
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 22
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 32
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 34
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 35
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 36
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 39
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 40
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 132
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": 181,
+      "function": 245
+    }
+  ]
+}

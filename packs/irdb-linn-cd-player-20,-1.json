@@ -1,0 +1,128 @@
+{
+  "id": "irdb-linn-cd-player-20,-1",
+  "brand": "Linn",
+  "category": "audioReceiver",
+  "model": "20, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "eject",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 112
+    }
+  ]
+}

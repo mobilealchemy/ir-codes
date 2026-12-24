@@ -1,0 +1,114 @@
+{
+  "id": "irdb-escient-dvd-player-2,22",
+  "brand": "Escient",
+  "category": "mediaPlayer",
+  "model": "2, 22",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 8
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 15
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 16
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 17
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 33
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 34
+    },
+    {
+      "key": "record",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 35
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 36
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 65
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 66
+    },
+    {
+      "key": "guide",
+      "protocolName": "rc6-6",
+      "device": 2,
+      "subdevice": 22,
+      "function": 78
+    }
+  ]
+}

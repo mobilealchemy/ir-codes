@@ -1,0 +1,135 @@
+{
+  "id": "irdb-integra-receiver-210,30",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 30",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "info",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "play",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "back",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec1-f16",
+      "device": 210,
+      "subdevice": 30,
+      "function": 72
+    }
+  ]
+}

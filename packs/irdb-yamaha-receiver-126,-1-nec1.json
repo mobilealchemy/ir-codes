@@ -1,0 +1,30 @@
+{
+  "id": "irdb-yamaha-receiver-126,-1-nec1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "126, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 126,
+      "subdevice": -1,
+      "function": 126
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 126,
+      "subdevice": -1,
+      "function": 126
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 126,
+      "subdevice": -1,
+      "function": 127
+    }
+  ]
+}

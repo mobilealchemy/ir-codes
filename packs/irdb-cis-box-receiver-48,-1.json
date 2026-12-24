@@ -1,0 +1,23 @@
+{
+  "id": "irdb-cis-box-receiver-48,-1",
+  "brand": "CIS BOX",
+  "category": "audioReceiver",
+  "model": "48, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "sony15",
+      "device": 48,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "sony15",
+      "device": 48,
+      "subdevice": -1,
+      "function": 19
+    }
+  ]
+}

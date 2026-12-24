@@ -1,0 +1,184 @@
+{
+  "id": "irdb-proscan-dvd-player-5,-1",
+  "brand": "Proscan",
+  "category": "mediaPlayer",
+  "model": "5, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "pause",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "guide",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "stop",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "back",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 51
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 57
+    },
+    {
+      "key": "dvd",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 58
+    },
+    {
+      "key": "power",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 59
+    },
+    {
+      "key": "info",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 120
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 148
+    },
+    {
+      "key": "ok",
+      "protocolName": "rca",
+      "device": 5,
+      "subdevice": -1,
+      "function": 244
+    }
+  ]
+}

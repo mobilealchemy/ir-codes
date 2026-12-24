@@ -1,0 +1,30 @@
+{
+  "id": "irdb-panasonic-dvd-player-160,0",
+  "brand": "Panasonic",
+  "category": "mediaPlayer",
+  "model": "160, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 0,
+      "function": 32
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 0,
+      "function": 33
+    },
+    {
+      "key": "mute",
+      "protocolName": "panasonic",
+      "device": 160,
+      "subdevice": 0,
+      "function": 50
+    }
+  ]
+}

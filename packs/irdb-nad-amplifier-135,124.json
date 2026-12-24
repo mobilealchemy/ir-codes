@@ -1,0 +1,44 @@
+{
+  "id": "irdb-nad-amplifier-135,124",
+  "brand": "NAD",
+  "category": "audioReceiver",
+  "model": "135, 124",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 128
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 133
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 136
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 137
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 140
+    }
+  ]
+}

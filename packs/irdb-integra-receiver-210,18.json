@@ -1,0 +1,44 @@
+{
+  "id": "irdb-integra-receiver-210,18",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 18",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 18,
+      "function": 66
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 18,
+      "function": 67
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 18,
+      "function": 95
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 18,
+      "function": 140
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 18,
+      "function": 203
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "irdb-adcom-receiver-26,-1-nec",
+  "brand": "Adcom",
+  "category": "audioReceiver",
+  "model": "26, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 86
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 136
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 137
+    }
+  ]
+}

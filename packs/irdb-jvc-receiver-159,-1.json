@@ -1,0 +1,37 @@
+{
+  "id": "irdb-jvc-receiver-159,-1",
+  "brand": "JVC",
+  "category": "audioReceiver",
+  "model": "159, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "jvc",
+      "device": 159,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "jvc",
+      "device": 159,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "jvc",
+      "device": 159,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "sleep",
+      "protocolName": "jvc",
+      "device": 159,
+      "subdevice": -1,
+      "function": 50
+    }
+  ]
+}

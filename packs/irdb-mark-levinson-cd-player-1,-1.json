@@ -1,0 +1,121 @@
+{
+  "id": "irdb-mark-levinson-cd-player-1,-1",
+  "brand": "Mark Levinson",
+  "category": "audioReceiver",
+  "model": "1, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit7",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "stop",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "digit2",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "digit5",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "digit8",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "play",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit3",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit6",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit9",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "repeat",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit0",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "mute",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "input",
+      "protocolName": "recs80",
+      "device": 1,
+      "subdevice": -1,
+      "function": 45
+    }
+  ]
+}

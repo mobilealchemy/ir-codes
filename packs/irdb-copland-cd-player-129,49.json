@@ -1,0 +1,44 @@
+{
+  "id": "irdb-copland-cd-player-129,49",
+  "brand": "Copland",
+  "category": "audioReceiver",
+  "model": "129, 49",
+  "version": 1,
+  "codes": [
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 129,
+      "subdevice": 49,
+      "function": 17
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 129,
+      "subdevice": 49,
+      "function": 19
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 129,
+      "subdevice": 49,
+      "function": 24
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 129,
+      "subdevice": 49,
+      "function": 75
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 129,
+      "subdevice": 49,
+      "function": 76
+    }
+  ]
+}

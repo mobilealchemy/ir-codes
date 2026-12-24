@@ -1,0 +1,30 @@
+{
+  "id": "irdb-marantz-tv-24,24",
+  "brand": "Marantz",
+  "category": "tv",
+  "model": "24, 24",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 24,
+      "subdevice": 24,
+      "function": 180
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 24,
+      "subdevice": 24,
+      "function": 181
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 24,
+      "subdevice": 24,
+      "function": 192
+    }
+  ]
+}

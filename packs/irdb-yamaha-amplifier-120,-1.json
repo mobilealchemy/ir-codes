@@ -1,0 +1,149 @@
+{
+  "id": "irdb-yamaha-amplifier-120,-1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "120, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "playPause",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 120,
+      "subdevice": -1,
+      "function": 79
+    }
+  ]
+}

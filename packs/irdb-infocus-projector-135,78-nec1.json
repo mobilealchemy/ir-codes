@@ -1,0 +1,23 @@
+{
+  "id": "irdb-infocus-projector-135,78-nec1",
+  "brand": "InFocus",
+  "category": "projector",
+  "model": "135, 78",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 57
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 58
+    }
+  ]
+}

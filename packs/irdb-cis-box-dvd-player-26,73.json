@@ -1,0 +1,23 @@
+{
+  "id": "irdb-cis-box-dvd-player-26,73",
+  "brand": "CIS BOX",
+  "category": "mediaPlayer",
+  "model": "26, 73",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 73,
+      "function": 0
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 73,
+      "function": 9
+    }
+  ]
+}

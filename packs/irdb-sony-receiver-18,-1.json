@@ -1,0 +1,23 @@
+{
+  "id": "irdb-sony-receiver-18,-1",
+  "brand": "Sony",
+  "category": "audioReceiver",
+  "model": "18, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "sony12",
+      "device": 18,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "sony12",
+      "device": 18,
+      "subdevice": -1,
+      "function": 54
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "irdb-cary-audio-design-dvd-player-23,-1",
+  "brand": "Cary Audio Design",
+  "category": "mediaPlayer",
+  "model": "23, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "eject",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "previous",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "next",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 23,
+      "subdevice": -1,
+      "function": 36
+    }
+  ]
+}

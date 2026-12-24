@@ -1,0 +1,72 @@
+{
+  "id": "irdb-integra-amplifier-71,-1",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "71, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit9",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit3",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit4",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit5",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit6",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit7",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "digit8",
+      "protocolName": "mitsubishi",
+      "device": 71,
+      "subdevice": -1,
+      "function": 56
+    }
+  ]
+}

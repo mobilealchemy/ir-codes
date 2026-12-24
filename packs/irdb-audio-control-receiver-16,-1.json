@@ -1,0 +1,44 @@
+{
+  "id": "irdb-audio-control-receiver-16,-1",
+  "brand": "Audio Control",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "shuffle",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 49
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 123
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 124
+    }
+  ]
+}

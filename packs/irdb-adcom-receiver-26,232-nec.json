@@ -1,0 +1,23 @@
+{
+  "id": "irdb-adcom-receiver-26,232-nec",
+  "brand": "Adcom",
+  "category": "audioReceiver",
+  "model": "26, 232",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 232,
+      "function": 206
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 232,
+      "function": 207
+    }
+  ]
+}

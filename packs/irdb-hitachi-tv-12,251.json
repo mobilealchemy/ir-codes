@@ -1,0 +1,121 @@
+{
+  "id": "irdb-hitachi-tv-12,251",
+  "brand": "Hitachi",
+  "category": "tv",
+  "model": "12, 251",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 129
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 132
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 133
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 134
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 135
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 136
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 137
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 138
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 139
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 140
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 141
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 143
+    },
+    {
+      "key": "guide",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 146
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 147
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 149
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 12,
+      "subdevice": 251,
+      "function": 240
+    }
+  ]
+}

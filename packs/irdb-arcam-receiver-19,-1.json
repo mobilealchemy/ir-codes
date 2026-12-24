@@ -1,0 +1,58 @@
+{
+  "id": "irdb-arcam-receiver-19,-1",
+  "brand": "Arcam",
+  "category": "audioReceiver",
+  "model": "19, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "input",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "tuner",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "dvd",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "tape",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "cd",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 17
+    }
+  ]
+}

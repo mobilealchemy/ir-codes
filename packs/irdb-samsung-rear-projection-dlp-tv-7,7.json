@@ -1,0 +1,23 @@
+{
+  "id": "irdb-samsung-rear-projection-dlp-tv-7,7",
+  "brand": "Samsung",
+  "category": "tv",
+  "model": "7, 7",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 152
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "necx",
+      "device": 7,
+      "subdevice": 7,
+      "function": 153
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "irdb-malata-dvd-player-1,-1",
+  "brand": "Malata",
+  "category": "mediaPlayer",
+  "model": "1, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 90
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 95
+    }
+  ]
+}

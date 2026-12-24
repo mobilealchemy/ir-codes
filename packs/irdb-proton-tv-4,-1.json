@@ -1,0 +1,135 @@
+{
+  "id": "irdb-proton-tv-4,-1",
+  "brand": "Proton",
+  "category": "tv",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "lastChannel",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 26
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "irdb-yamaha-cd-player-121,-1-nec2",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "121, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 121,
+      "subdevice": -1,
+      "function": 24
+    }
+  ]
+}

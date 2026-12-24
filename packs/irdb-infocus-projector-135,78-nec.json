@@ -1,0 +1,51 @@
+{
+  "id": "irdb-infocus-projector-135,78-nec",
+  "brand": "InFocus",
+  "category": "projector",
+  "model": "135, 78",
+  "version": 1,
+  "codes": [
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 2
+    },
+    {
+      "key": "freeze",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 14
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 23
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 50
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 57
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 78,
+      "function": 58
+    }
+  ]
+}

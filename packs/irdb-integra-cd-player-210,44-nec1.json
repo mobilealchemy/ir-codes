@@ -1,0 +1,128 @@
+{
+  "id": "irdb-integra-cd-player-210,44-nec1",
+  "brand": "Integra",
+  "category": "audioReceiver",
+  "model": "210, 44",
+  "version": 1,
+  "codes": [
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 6
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 11
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 12
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 13
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 14
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 16
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 17
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 18
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 19
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 24
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 25
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 26
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 27
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 28
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 31
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 70
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 210,
+      "subdevice": 44,
+      "function": 142
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "irdb-denon-cd-player-6,-1",
+  "brand": "Denon",
+  "category": "audioReceiver",
+  "model": "6, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 129
+    },
+    {
+      "key": "eject",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 130
+    },
+    {
+      "key": "repeat",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 142
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 158
+    },
+    {
+      "key": "digit0",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 160
+    },
+    {
+      "key": "digit1",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 161
+    },
+    {
+      "key": "digit2",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 162
+    },
+    {
+      "key": "digit3",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 163
+    },
+    {
+      "key": "digit4",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 164
+    },
+    {
+      "key": "digit5",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 165
+    },
+    {
+      "key": "digit6",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 166
+    },
+    {
+      "key": "digit8",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 168
+    },
+    {
+      "key": "digit9",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 169
+    }
+  ]
+}

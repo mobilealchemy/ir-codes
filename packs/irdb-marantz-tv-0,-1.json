@@ -1,0 +1,37 @@
+{
+  "id": "irdb-marantz-tv-0,-1",
+  "brand": "Marantz",
+  "category": "tv",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 63
+    }
+  ]
+}

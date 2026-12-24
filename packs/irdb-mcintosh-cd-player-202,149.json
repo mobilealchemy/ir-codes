@@ -1,0 +1,58 @@
+{
+  "id": "irdb-mcintosh-cd-player-202,149",
+  "brand": "McIntosh",
+  "category": "audioReceiver",
+  "model": "202, 149",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 64
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 66
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 68
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 72
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 73
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 75
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 202,
+      "subdevice": 149,
+      "function": 91
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "irdb-rotel-cd-player-20,-1",
+  "brand": "Rotel",
+  "category": "audioReceiver",
+  "model": "20, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fastForward",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 54
+    }
+  ]
+}

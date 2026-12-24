@@ -1,0 +1,135 @@
+{
+  "id": "irdb-cis-box-receiver-16,-1",
+  "brand": "CIS BOX",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "ok",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "mute",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "tuner",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "cd",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "info",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 75
+    },
+    {
+      "key": "dvd",
+      "protocolName": "sony12",
+      "device": 16,
+      "subdevice": -1,
+      "function": 125
+    }
+  ]
+}

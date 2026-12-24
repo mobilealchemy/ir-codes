@@ -1,0 +1,30 @@
+{
+  "id": "irdb-nec-receiver-26,197",
+  "brand": "NEC",
+  "category": "audioReceiver",
+  "model": "26, 197",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 197,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 197,
+      "function": 3
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": 197,
+      "function": 84
+    }
+  ]
+}

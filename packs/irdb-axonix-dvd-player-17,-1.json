@@ -1,0 +1,149 @@
+{
+  "id": "irdb-axonix-dvd-player-17,-1",
+  "brand": "Axonix",
+  "category": "mediaPlayer",
+  "model": "17, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 66
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 71
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 71
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 71
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 79
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "exit",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 88
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 89
+    },
+    {
+      "key": "record",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 92
+    },
+    {
+      "key": "home",
+      "protocolName": "rc5",
+      "device": 17,
+      "subdevice": -1,
+      "function": 96
+    }
+  ]
+}

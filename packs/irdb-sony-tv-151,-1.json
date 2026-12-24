@@ -1,0 +1,65 @@
+{
+  "id": "irdb-sony-tv-151,-1",
+  "brand": "Sony",
+  "category": "tv",
+  "model": "151, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "pause",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "play",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "record",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "previous",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "next",
+      "protocolName": "sony15",
+      "device": 151,
+      "subdevice": -1,
+      "function": 61
+    }
+  ]
+}

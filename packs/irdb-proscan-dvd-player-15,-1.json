@@ -1,0 +1,23 @@
+{
+  "id": "irdb-proscan-dvd-player-15,-1",
+  "brand": "Proscan",
+  "category": "mediaPlayer",
+  "model": "15, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "mute",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 63
+    },
+    {
+      "key": "input",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 163
+    }
+  ]
+}

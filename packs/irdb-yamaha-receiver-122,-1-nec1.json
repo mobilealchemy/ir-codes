@@ -1,0 +1,247 @@
+{
+  "id": "irdb-yamaha-receiver-122,-1-nec1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "122, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 83
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 87
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 96
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 97
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 98
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 99
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 100
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 101
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 102
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 103
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 104
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 105
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 132
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 132
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 141
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 152
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 122,
+      "subdevice": -1,
+      "function": 170
+    }
+  ]
+}

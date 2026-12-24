@@ -1,0 +1,156 @@
+{
+  "id": "irdb-aiwa-vcr-127,0",
+  "brand": "Aiwa",
+  "category": "mediaPlayer",
+  "model": "127, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 10
+    },
+    {
+      "key": "input",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 14
+    },
+    {
+      "key": "info",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 16
+    },
+    {
+      "key": "play",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 21
+    },
+    {
+      "key": "stop",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 26
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 64
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 65
+    },
+    {
+      "key": "eject",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 72
+    },
+    {
+      "key": "menu",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 129
+    },
+    {
+      "key": "ok",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 159
+    },
+    {
+      "key": "freeze",
+      "protocolName": "aiwa",
+      "device": 127,
+      "subdevice": 0,
+      "function": 193
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "irdb-jvc-dvd-player-239,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "239, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "stop",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "eject",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "back",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "play",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "pause",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "info",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 84
+    },
+    {
+      "key": "repeat",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 91
+    },
+    {
+      "key": "digit0",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 96
+    },
+    {
+      "key": "digit1",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 97
+    },
+    {
+      "key": "digit2",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 98
+    },
+    {
+      "key": "digit3",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 99
+    },
+    {
+      "key": "digit4",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 100
+    },
+    {
+      "key": "digit5",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 101
+    },
+    {
+      "key": "digit6",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 102
+    },
+    {
+      "key": "digit7",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 103
+    },
+    {
+      "key": "digit8",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 104
+    },
+    {
+      "key": "digit9",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 105
+    },
+    {
+      "key": "settings",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 127
+    },
+    {
+      "key": "next",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 176
+    },
+    {
+      "key": "previous",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 177
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 188
+    },
+    {
+      "key": "menu",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 193
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 200
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 205
+    },
+    {
+      "key": "up",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 208
+    },
+    {
+      "key": "down",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 209
+    },
+    {
+      "key": "right",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 211
+    },
+    {
+      "key": "ok",
+      "protocolName": "jvc",
+      "device": 239,
+      "subdevice": -1,
+      "function": 212
+    }
+  ]
+}

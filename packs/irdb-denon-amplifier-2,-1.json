@@ -1,0 +1,51 @@
+{
+  "id": "irdb-denon-amplifier-2,-1",
+  "brand": "Denon",
+  "category": "audioReceiver",
+  "model": "2, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "phono",
+      "protocolName": "denon",
+      "device": 2,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "cd",
+      "protocolName": "denon",
+      "device": 2,
+      "subdevice": -1,
+      "function": 66
+    },
+    {
+      "key": "tuner",
+      "protocolName": "denon",
+      "device": 2,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "denon",
+      "device": 2,
+      "subdevice": -1,
+      "function": 76
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "denon",
+      "device": 2,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "power",
+      "protocolName": "denon",
+      "device": 2,
+      "subdevice": -1,
+      "function": 80
+    }
+  ]
+}

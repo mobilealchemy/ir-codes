@@ -1,0 +1,205 @@
+{
+  "id": "irdb-meridian-dvd-player-19,-1",
+  "brand": "Meridian",
+  "category": "mediaPlayer",
+  "model": "19, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "eject",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "record",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "settings",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "back",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 83
+    },
+    {
+      "key": "left",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 85
+    },
+    {
+      "key": "right",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 86
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 87
+    }
+  ]
+}

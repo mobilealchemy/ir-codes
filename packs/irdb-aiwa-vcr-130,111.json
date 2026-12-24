@@ -1,0 +1,23 @@
+{
+  "id": "irdb-aiwa-vcr-130,111",
+  "brand": "Aiwa",
+  "category": "mediaPlayer",
+  "model": "130, 111",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 111,
+      "function": 24
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 111,
+      "function": 30
+    }
+  ]
+}

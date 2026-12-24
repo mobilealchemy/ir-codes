@@ -1,0 +1,268 @@
+{
+  "id": "irdb-emerson-tv-135,34-nec1",
+  "brand": "Emerson",
+  "category": "tv",
+  "model": "135, 34",
+  "version": 1,
+  "codes": [
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 80
+    },
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 82
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 83
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 91
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 92
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 94
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 96
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 114
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 115
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 122
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 123
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 198
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 199
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 200
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 201
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 203
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 207
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 208
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 223
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 224
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 225
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 226
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 227
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 228
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 229
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 230
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 231
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 232
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 233
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 239
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 240
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 241
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 243
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 246
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 247
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 250
+    },
+    {
+      "key": "fanSpeedUp",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 251
+    }
+  ]
+}

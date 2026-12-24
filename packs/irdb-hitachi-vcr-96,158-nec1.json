@@ -1,0 +1,107 @@
+{
+  "id": "irdb-hitachi-vcr-96,158-nec1",
+  "brand": "Hitachi",
+  "category": "mediaPlayer",
+  "model": "96, 158",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 4
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 5
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 12
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 13
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 14
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 15
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 23
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 28
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 29
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 30
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 31
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 57
+    },
+    {
+      "key": "guide",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 59
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 96,
+      "subdevice": 158,
+      "function": 66
+    }
+  ]
+}

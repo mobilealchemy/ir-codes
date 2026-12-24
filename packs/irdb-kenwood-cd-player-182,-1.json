@@ -1,0 +1,142 @@
+{
+  "id": "irdb-kenwood-cd-player-182,-1",
+  "brand": "Kenwood",
+  "category": "audioReceiver",
+  "model": "182, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "playPause",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 72
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 79
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": -1,
+      "function": 145
+    }
+  ]
+}

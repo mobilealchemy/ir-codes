@@ -1,0 +1,23 @@
+{
+  "id": "irdb-bnk-components-receiver-27,78-nec",
+  "brand": "BnK Components",
+  "category": "audioReceiver",
+  "model": "27, 78",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 2
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 59
+    }
+  ]
+}

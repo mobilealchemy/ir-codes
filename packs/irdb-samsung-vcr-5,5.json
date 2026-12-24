@@ -1,0 +1,198 @@
+{
+  "id": "irdb-samsung-vcr-5,5",
+  "brand": "Samsung",
+  "category": "mediaPlayer",
+  "model": "5, 5",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 2
+    },
+    {
+      "key": "digit1",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 4
+    },
+    {
+      "key": "digit2",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 5
+    },
+    {
+      "key": "digit3",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 6
+    },
+    {
+      "key": "digit4",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 8
+    },
+    {
+      "key": "digit5",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 9
+    },
+    {
+      "key": "digit6",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 10
+    },
+    {
+      "key": "digit7",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 12
+    },
+    {
+      "key": "digit8",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 13
+    },
+    {
+      "key": "digit9",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 14
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 16
+    },
+    {
+      "key": "digit0",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 17
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 18
+    },
+    {
+      "key": "record",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 20
+    },
+    {
+      "key": "stop",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 21
+    },
+    {
+      "key": "pause",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 22
+    },
+    {
+      "key": "rewind",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 24
+    },
+    {
+      "key": "play",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 25
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 26
+    },
+    {
+      "key": "info",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 30
+    },
+    {
+      "key": "menu",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 31
+    },
+    {
+      "key": "eject",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 32
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 34
+    },
+    {
+      "key": "input",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 36
+    },
+    {
+      "key": "sleep",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 61
+    },
+    {
+      "key": "ok",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 92
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "necx",
+      "device": 5,
+      "subdevice": 5,
+      "function": 117
+    }
+  ]
+}

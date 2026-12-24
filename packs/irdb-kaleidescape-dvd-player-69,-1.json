@@ -1,0 +1,65 @@
+{
+  "id": "irdb-kaleidescape-dvd-player-69,-1",
+  "brand": "Kaleidescape",
+  "category": "mediaPlayer",
+  "model": "69, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "pageUp",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 186
+    },
+    {
+      "key": "pageDown",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 187
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 69,
+      "subdevice": -1,
+      "function": 243
+    }
+  ]
+}

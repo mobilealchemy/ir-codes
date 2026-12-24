@@ -1,0 +1,205 @@
+{
+  "id": "irdb-mitsubishi-dvd-player-103,-1",
+  "brand": "Mitsubishi",
+  "category": "mediaPlayer",
+  "model": "103, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit9",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "power",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "play",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit2",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit3",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "stop",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "repeat",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit4",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "info",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "pause",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit5",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit6",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit7",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 48
+    },
+    {
+      "key": "ok",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "eject",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "digit8",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 56
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 62
+    },
+    {
+      "key": "up",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "down",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 80
+    },
+    {
+      "key": "menu",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 82
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 99
+    },
+    {
+      "key": "left",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 101
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 102
+    },
+    {
+      "key": "right",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 109
+    },
+    {
+      "key": "back",
+      "protocolName": "mitsubishi",
+      "device": 103,
+      "subdevice": -1,
+      "function": 111
+    }
+  ]
+}

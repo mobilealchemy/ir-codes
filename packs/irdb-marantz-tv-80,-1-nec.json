@@ -1,0 +1,23 @@
+{
+  "id": "irdb-marantz-tv-80,-1-nec",
+  "brand": "Marantz",
+  "category": "tv",
+  "model": "80, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 62
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 80,
+      "subdevice": -1,
+      "function": 63
+    }
+  ]
+}

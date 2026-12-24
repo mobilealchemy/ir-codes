@@ -1,0 +1,93 @@
+{
+  "id": "irdb-sony-receiver-13,-1",
+  "brand": "Sony",
+  "category": "audioReceiver",
+  "model": "13, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "tuner",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "ok",
+      "protocolName": "sony12",
+      "device": 13,
+      "subdevice": -1,
+      "function": 83
+    }
+  ]
+}

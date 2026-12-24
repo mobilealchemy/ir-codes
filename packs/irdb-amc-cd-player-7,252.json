@@ -1,0 +1,107 @@
+{
+  "id": "irdb-amc-cd-player-7,252",
+  "brand": "AMC",
+  "category": "audioReceiver",
+  "model": "7, 252",
+  "version": 1,
+  "codes": [
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 0
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 1
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 9
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 11
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 13
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 15
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 17
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 19
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 21
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 23
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 25
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 27
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 29
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 7,
+      "subdevice": 252,
+      "function": 31
+    }
+  ]
+}

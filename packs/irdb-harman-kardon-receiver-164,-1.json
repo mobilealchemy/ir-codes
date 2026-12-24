@@ -1,0 +1,23 @@
+{
+  "id": "irdb-harman-kardon-receiver-164,-1",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "164, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 164,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 164,
+      "subdevice": -1,
+      "function": 1
+    }
+  ]
+}

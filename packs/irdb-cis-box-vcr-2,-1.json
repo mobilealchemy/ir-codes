@@ -1,0 +1,65 @@
+{
+  "id": "irdb-cis-box-vcr-2,-1",
+  "brand": "CIS BOX",
+  "category": "mediaPlayer",
+  "model": "2, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "channelUp",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "eject",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "stop",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "pause",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "play",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "record",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "menu",
+      "protocolName": "sony12",
+      "device": 2,
+      "subdevice": -1,
+      "function": 81
+    }
+  ]
+}

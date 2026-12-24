@@ -1,0 +1,44 @@
+{
+  "id": "irdb-cambridge-audio-receiver-192,63",
+  "brand": "Cambridge Audio",
+  "category": "audioReceiver",
+  "model": "192, 63",
+  "version": 1,
+  "codes": [
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 192,
+      "subdevice": 63,
+      "function": 27
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 192,
+      "subdevice": 63,
+      "function": 29
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 192,
+      "subdevice": 63,
+      "function": 82
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 192,
+      "subdevice": 63,
+      "function": 93
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 192,
+      "subdevice": 63,
+      "function": 94
+    }
+  ]
+}

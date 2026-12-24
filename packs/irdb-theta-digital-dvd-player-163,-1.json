@@ -1,0 +1,156 @@
+{
+  "id": "irdb-theta-digital-dvd-player-163,-1",
+  "brand": "Theta Digital",
+  "category": "mediaPlayer",
+  "model": "163, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 152
+    },
+    {
+      "key": "digit0",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit1",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit2",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit3",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit4",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit5",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit6",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit7",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit8",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit9",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "info",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "ok",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "menu",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "eject",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "next",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 156
+    },
+    {
+      "key": "play",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 158
+    },
+    {
+      "key": "pause",
+      "protocolName": "pioneer",
+      "device": 163,
+      "subdevice": -1,
+      "function": 159
+    }
+  ]
+}

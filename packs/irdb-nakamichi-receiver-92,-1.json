@@ -1,0 +1,72 @@
+{
+  "id": "irdb-nakamichi-receiver-92,-1",
+  "brand": "Nakamichi",
+  "category": "audioReceiver",
+  "model": "92, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "phono",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 92,
+      "subdevice": -1,
+      "function": 73
+    }
+  ]
+}

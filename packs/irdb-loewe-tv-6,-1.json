@@ -1,0 +1,58 @@
+{
+  "id": "irdb-loewe-tv-6,-1",
+  "brand": "Loewe",
+  "category": "tv",
+  "model": "6, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 41
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 50
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 52
+    },
+    {
+      "key": "green",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "record",
+      "protocolName": "rc5",
+      "device": 6,
+      "subdevice": -1,
+      "function": 55
+    }
+  ]
+}

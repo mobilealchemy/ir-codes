@@ -1,0 +1,37 @@
+{
+  "id": "irdb-bogen-amplifier-1,-1",
+  "brand": "Bogen",
+  "category": "audioReceiver",
+  "model": "1, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 1,
+      "subdevice": -1,
+      "function": 25
+    }
+  ]
+}

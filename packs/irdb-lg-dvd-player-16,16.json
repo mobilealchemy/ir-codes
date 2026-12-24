@@ -1,0 +1,23 @@
+{
+  "id": "irdb-lg-dvd-player-16,16",
+  "brand": "LG",
+  "category": "mediaPlayer",
+  "model": "16, 16",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "necx",
+      "device": 16,
+      "subdevice": 16,
+      "function": 248
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "necx",
+      "device": 16,
+      "subdevice": 16,
+      "function": 249
+    }
+  ]
+}

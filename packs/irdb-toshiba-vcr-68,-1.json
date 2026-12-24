@@ -1,0 +1,149 @@
+{
+  "id": "irdb-toshiba-vcr-68,-1",
+  "brand": "Toshiba",
+  "category": "mediaPlayer",
+  "model": "68, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "sleep",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 79
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 131
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 68,
+      "subdevice": -1,
+      "function": 245
+    }
+  ]
+}

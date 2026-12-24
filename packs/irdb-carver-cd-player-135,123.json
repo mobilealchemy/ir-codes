@@ -1,0 +1,114 @@
+{
+  "id": "irdb-carver-cd-player-135,123",
+  "brand": "Carver",
+  "category": "audioReceiver",
+  "model": "135, 123",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 136
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 138
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 140
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 141
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 142
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 142
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 143
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 143
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 144
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 145
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 146
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 147
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 149
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 150
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 123,
+      "function": 159
+    }
+  ]
+}

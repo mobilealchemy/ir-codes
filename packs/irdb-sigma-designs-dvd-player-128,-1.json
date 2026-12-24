@@ -1,0 +1,142 @@
+{
+  "id": "irdb-sigma-designs-dvd-player-128,-1",
+  "brand": "Sigma Designs",
+  "category": "mediaPlayer",
+  "model": "128, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "playPause",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 68
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": -1,
+      "function": 76
+    }
+  ]
+}

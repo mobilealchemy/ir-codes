@@ -1,0 +1,23 @@
+{
+  "id": "irdb-jvc-tv-31,-1",
+  "brand": "JVC",
+  "category": "tv",
+  "model": "31, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "jvc",
+      "device": 31,
+      "subdevice": -1,
+      "function": 218
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "jvc",
+      "device": 31,
+      "subdevice": -1,
+      "function": 221
+    }
+  ]
+}

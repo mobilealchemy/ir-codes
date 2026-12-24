@@ -1,0 +1,135 @@
+{
+  "id": "irdb-marantz-vcr-5,-1",
+  "brand": "Marantz",
+  "category": "mediaPlayer",
+  "model": "5, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "menu",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "eject",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 45
+    },
+    {
+      "key": "play",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 53
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 54
+    },
+    {
+      "key": "record",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 55
+    },
+    {
+      "key": "sleep",
+      "protocolName": "rc5",
+      "device": 5,
+      "subdevice": -1,
+      "function": 69
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "irdb-yamaha-projector-209,-1-nec1",
+  "brand": "Yamaha",
+  "category": "projector",
+  "model": "209, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 96
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 97
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 112
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 194
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 211
+    },
+    {
+      "key": "input",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 214
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "nec",
+      "device": 209,
+      "subdevice": -1,
+      "function": 215
+    }
+  ]
+}

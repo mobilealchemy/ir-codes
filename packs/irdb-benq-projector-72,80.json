@@ -1,0 +1,23 @@
+{
+  "id": "irdb-benq-projector-72,80",
+  "brand": "BenQ",
+  "category": "projector",
+  "model": "72, 80",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pageDown",
+      "protocolName": "nec",
+      "device": 72,
+      "subdevice": 80,
+      "function": 5
+    },
+    {
+      "key": "pageUp",
+      "protocolName": "nec",
+      "device": 72,
+      "subdevice": 80,
+      "function": 6
+    }
+  ]
+}

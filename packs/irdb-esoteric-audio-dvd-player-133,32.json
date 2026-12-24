@@ -1,0 +1,198 @@
+{
+  "id": "irdb-esoteric-audio-dvd-player-133,32",
+  "brand": "Esoteric Audio",
+  "category": "mediaPlayer",
+  "model": "133, 32",
+  "version": 1,
+  "codes": [
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 0
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 1
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 2
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 3
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 4
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 5
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 6
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 7
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 9
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 10
+    },
+    {
+      "key": "previous",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 11
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 12
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 13
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 14
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 15
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 17
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 21
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 22
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 23
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 29
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 66
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 69
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 71
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 74
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 77
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 82
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 133,
+      "subdevice": 32,
+      "function": 83
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "irdb-nec-vcr-10,-1",
+  "brand": "NEC",
+  "category": "mediaPlayer",
+  "model": "10, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 10,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 10,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 10,
+      "subdevice": -1,
+      "function": 15
+    }
+  ]
+}

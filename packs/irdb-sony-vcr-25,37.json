@@ -1,0 +1,177 @@
+{
+  "id": "irdb-sony-vcr-25,37",
+  "brand": "Sony",
+  "category": "mediaPlayer",
+  "model": "25, 37",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 0
+    },
+    {
+      "key": "info",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 1
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 3
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 5
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 7
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 9
+    },
+    {
+      "key": "up",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 10
+    },
+    {
+      "key": "power",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 21
+    },
+    {
+      "key": "eject",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 22
+    },
+    {
+      "key": "stop",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 24
+    },
+    {
+      "key": "pause",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 25
+    },
+    {
+      "key": "play",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 26
+    },
+    {
+      "key": "rewind",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 27
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 28
+    },
+    {
+      "key": "record",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 29
+    },
+    {
+      "key": "down",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 67
+    },
+    {
+      "key": "menu",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 77
+    },
+    {
+      "key": "right",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 97
+    },
+    {
+      "key": "left",
+      "protocolName": "sony20",
+      "device": 25,
+      "subdevice": 37,
+      "function": 98
+    }
+  ]
+}

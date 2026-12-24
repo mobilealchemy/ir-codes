@@ -1,0 +1,30 @@
+{
+  "id": "irdb-loewe-dvd-player-0,-1",
+  "brand": "Loewe",
+  "category": "mediaPlayer",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 0,
+      "subdevice": -1,
+      "function": 21
+    }
+  ]
+}

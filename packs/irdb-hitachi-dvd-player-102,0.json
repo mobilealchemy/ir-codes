@@ -1,0 +1,177 @@
+{
+  "id": "irdb-hitachi-dvd-player-102,0",
+  "brand": "Hitachi",
+  "category": "mediaPlayer",
+  "model": "102, 0",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 128
+    },
+    {
+      "key": "digit1",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 129
+    },
+    {
+      "key": "digit2",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 130
+    },
+    {
+      "key": "digit3",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 131
+    },
+    {
+      "key": "digit4",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 132
+    },
+    {
+      "key": "digit5",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 133
+    },
+    {
+      "key": "digit6",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 134
+    },
+    {
+      "key": "digit7",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 135
+    },
+    {
+      "key": "digit8",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 136
+    },
+    {
+      "key": "digit9",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 137
+    },
+    {
+      "key": "settings",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 139
+    },
+    {
+      "key": "eject",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 140
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 142
+    },
+    {
+      "key": "info",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 143
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 144
+    },
+    {
+      "key": "power",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 145
+    },
+    {
+      "key": "menu",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 148
+    },
+    {
+      "key": "back",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 149
+    },
+    {
+      "key": "ok",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 155
+    },
+    {
+      "key": "repeat",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 157
+    },
+    {
+      "key": "playPause",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 160
+    },
+    {
+      "key": "stop",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 162
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 167
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "aiwa",
+      "device": 102,
+      "subdevice": 0,
+      "function": 170
+    }
+  ]
+}

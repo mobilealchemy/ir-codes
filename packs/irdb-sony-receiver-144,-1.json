@@ -1,0 +1,23 @@
+{
+  "id": "irdb-sony-receiver-144,-1",
+  "brand": "Sony",
+  "category": "audioReceiver",
+  "model": "144, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "fanMode",
+      "protocolName": "sony15",
+      "device": 144,
+      "subdevice": -1,
+      "function": 110
+    },
+    {
+      "key": "menu",
+      "protocolName": "sony15",
+      "device": 144,
+      "subdevice": -1,
+      "function": 119
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "irdb-bnk-components-receiver-27,78-nec2",
+  "brand": "BnK Components",
+  "category": "audioReceiver",
+  "model": "27, 78",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 1
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 2
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 3
+    },
+    {
+      "key": "tape",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 11
+    },
+    {
+      "key": "dvd",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 13
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 14
+    },
+    {
+      "key": "cd",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 15
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 31
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 32
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 35
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 36
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 38
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 45
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 46
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 47
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 48
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 49
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 50
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 51
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 53
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 54
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 55
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 57
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 58
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 59
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 62
+    },
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 27,
+      "subdevice": 78,
+      "function": 125
+    }
+  ]
+}

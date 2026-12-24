@@ -1,0 +1,219 @@
+{
+  "id": "irdb-kenwood-dvd-player-182,12",
+  "brand": "Kenwood",
+  "category": "mediaPlayer",
+  "model": "182, 12",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 9
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 17
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 18
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 19
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 25
+    },
+    {
+      "key": "pictureMode",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 31
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 79
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 136
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 137
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 140
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 145
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 192
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 194
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 196
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 200
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 201
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 211
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 214
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 215
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 216
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 182,
+      "subdevice": 12,
+      "function": 217
+    }
+  ]
+}

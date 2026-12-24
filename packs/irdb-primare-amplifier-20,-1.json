@@ -1,0 +1,37 @@
+{
+  "id": "irdb-primare-amplifier-20,-1",
+  "brand": "Primare",
+  "category": "audioReceiver",
+  "model": "20, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "power",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 12
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 20,
+      "subdevice": -1,
+      "function": 17
+    }
+  ]
+}

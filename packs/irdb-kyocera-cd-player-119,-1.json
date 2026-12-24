@@ -1,0 +1,30 @@
+{
+  "id": "irdb-kyocera-cd-player-119,-1",
+  "brand": "Kyocera",
+  "category": "audioReceiver",
+  "model": "119, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 119,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 119,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 119,
+      "subdevice": -1,
+      "function": 76
+    }
+  ]
+}

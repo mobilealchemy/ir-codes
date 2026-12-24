@@ -1,0 +1,135 @@
+{
+  "id": "irdb-adcom-cd-player-26,-1",
+  "brand": "Adcom",
+  "category": "audioReceiver",
+  "model": "26, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 73
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 26,
+      "subdevice": -1,
+      "function": 78
+    }
+  ]
+}

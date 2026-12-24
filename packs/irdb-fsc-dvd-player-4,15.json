@@ -1,0 +1,163 @@
+{
+  "id": "irdb-fsc-dvd-player-4,15",
+  "brand": "FSC",
+  "category": "mediaPlayer",
+  "model": "4, 15",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 2
+    },
+    {
+      "key": "digit3",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 3
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 4
+    },
+    {
+      "key": "digit5",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 5
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 6
+    },
+    {
+      "key": "digit7",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 7
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 8
+    },
+    {
+      "key": "digit9",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 9
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 11
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 12
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 14
+    },
+    {
+      "key": "info",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 15
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 18
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 19
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 22
+    },
+    {
+      "key": "record",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 23
+    },
+    {
+      "key": "pause",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 24
+    },
+    {
+      "key": "stop",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 25
+    },
+    {
+      "key": "back",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 35
+    },
+    {
+      "key": "guide",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 15,
+      "function": 38
+    }
+  ]
+}

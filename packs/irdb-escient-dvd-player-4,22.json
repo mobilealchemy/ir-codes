@@ -1,0 +1,177 @@
+{
+  "id": "irdb-escient-dvd-player-4,22",
+  "brand": "Escient",
+  "category": "mediaPlayer",
+  "model": "4, 22",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 0
+    },
+    {
+      "key": "digit1",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 1
+    },
+    {
+      "key": "digit2",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 8
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 10
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 12
+    },
+    {
+      "key": "power",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 15
+    },
+    {
+      "key": "ok",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 16
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 17
+    },
+    {
+      "key": "settings",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 18
+    },
+    {
+      "key": "guide",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 20
+    },
+    {
+      "key": "rewind",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 32
+    },
+    {
+      "key": "play",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 33
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 34
+    },
+    {
+      "key": "record",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 35
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 39
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 47
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 48
+    },
+    {
+      "key": "previous",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 50
+    },
+    {
+      "key": "repeat",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 51
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 65
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "rc6-6",
+      "device": 4,
+      "subdevice": 22,
+      "function": 66
+    }
+  ]
+}

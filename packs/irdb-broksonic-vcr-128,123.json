@@ -1,0 +1,37 @@
+{
+  "id": "irdb-broksonic-vcr-128,123",
+  "brand": "Broksonic",
+  "category": "mediaPlayer",
+  "model": "128, 123",
+  "version": 1,
+  "codes": [
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 123,
+      "function": 21
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 123,
+      "function": 22
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 123,
+      "function": 23
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 128,
+      "subdevice": 123,
+      "function": 26
+    }
+  ]
+}

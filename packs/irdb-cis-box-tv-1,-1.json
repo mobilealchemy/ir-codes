@@ -1,0 +1,37 @@
+{
+  "id": "irdb-cis-box-tv-1,-1",
+  "brand": "CIS BOX",
+  "category": "tv",
+  "model": "1, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "guide",
+      "protocolName": "sony12",
+      "device": 1,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "sony12",
+      "device": 1,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "info",
+      "protocolName": "sony12",
+      "device": 1,
+      "subdevice": -1,
+      "function": 58
+    },
+    {
+      "key": "exit",
+      "protocolName": "sony12",
+      "device": 1,
+      "subdevice": -1,
+      "function": 99
+    }
+  ]
+}

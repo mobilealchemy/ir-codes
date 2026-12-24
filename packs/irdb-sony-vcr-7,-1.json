@@ -1,0 +1,184 @@
+{
+  "id": "irdb-sony-vcr-7,-1",
+  "brand": "Sony",
+  "category": "mediaPlayer",
+  "model": "7, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "digit3",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "digit5",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 5
+    },
+    {
+      "key": "digit7",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "digit9",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "ok",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "power",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "eject",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "stop",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "pause",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "play",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "record",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "input",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 42
+    },
+    {
+      "key": "powerOn",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 47
+    },
+    {
+      "key": "menu",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "info",
+      "protocolName": "sony12",
+      "device": 7,
+      "subdevice": -1,
+      "function": 90
+    }
+  ]
+}

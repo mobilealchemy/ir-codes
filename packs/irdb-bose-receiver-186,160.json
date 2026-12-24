@@ -1,0 +1,37 @@
+{
+  "id": "irdb-bose-receiver-186,160",
+  "brand": "Bose",
+  "category": "audioReceiver",
+  "model": "186, 160",
+  "version": 1,
+  "codes": [
+    {
+      "key": "mute",
+      "protocolName": "pioneer",
+      "device": 186,
+      "subdevice": 160,
+      "function": 1
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "pioneer",
+      "device": 186,
+      "subdevice": 160,
+      "function": 2
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "pioneer",
+      "device": 186,
+      "subdevice": 160,
+      "function": 3
+    },
+    {
+      "key": "power",
+      "protocolName": "pioneer",
+      "device": 186,
+      "subdevice": 160,
+      "function": 76
+    }
+  ]
+}

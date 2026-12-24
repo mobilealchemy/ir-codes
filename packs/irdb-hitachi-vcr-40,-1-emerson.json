@@ -1,0 +1,149 @@
+{
+  "id": "irdb-hitachi-vcr-40,-1-emerson",
+  "brand": "Hitachi",
+  "category": "mediaPlayer",
+  "model": "40, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "ok",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "info",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 6
+    },
+    {
+      "key": "channelDown",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "play",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 10
+    },
+    {
+      "key": "pause",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "channelUp",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "menu",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "record",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "stop",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 28
+    },
+    {
+      "key": "digit1",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "power",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit2",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit3",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit4",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "digit5",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "digit6",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit7",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "digit8",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit9",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit0",
+      "protocolName": "emerson",
+      "device": 40,
+      "subdevice": -1,
+      "function": 41
+    }
+  ]
+}

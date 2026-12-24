@@ -1,0 +1,100 @@
+{
+  "id": "irdb-jvc-vcr-3,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "3, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "digit0",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 32
+    },
+    {
+      "key": "digit1",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 33
+    },
+    {
+      "key": "digit2",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 34
+    },
+    {
+      "key": "digit3",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 35
+    },
+    {
+      "key": "digit4",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 36
+    },
+    {
+      "key": "digit5",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 37
+    },
+    {
+      "key": "digit6",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 38
+    },
+    {
+      "key": "digit7",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 39
+    },
+    {
+      "key": "digit8",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 40
+    },
+    {
+      "key": "digit9",
+      "protocolName": "jvc",
+      "device": 3,
+      "subdevice": -1,
+      "function": 41
+    }
+  ]
+}

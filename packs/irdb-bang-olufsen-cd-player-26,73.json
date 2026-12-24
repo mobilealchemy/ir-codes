@@ -1,0 +1,23 @@
+{
+  "id": "irdb-bang-olufsen-cd-player-26,73",
+  "brand": "Bang Olufsen",
+  "category": "audioReceiver",
+  "model": "26, 73",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 73,
+      "function": 50
+    },
+    {
+      "key": "stop",
+      "protocolName": "sony20",
+      "device": 26,
+      "subdevice": 73,
+      "function": 56
+    }
+  ]
+}

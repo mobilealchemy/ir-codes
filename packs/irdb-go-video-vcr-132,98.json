@@ -1,0 +1,58 @@
+{
+  "id": "irdb-go-video-vcr-132,98",
+  "brand": "Go Video",
+  "category": "mediaPlayer",
+  "model": "132, 98",
+  "version": 1,
+  "codes": [
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 5
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 6
+    },
+    {
+      "key": "record",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 10
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 17
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 20
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 23
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 98,
+      "function": 31
+    }
+  ]
+}

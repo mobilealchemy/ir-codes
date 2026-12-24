@@ -1,0 +1,198 @@
+{
+  "id": "irdb-apex-dvd-player-4,-1",
+  "brand": "Apex",
+  "category": "mediaPlayer",
+  "model": "4, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 15
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 26
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 27
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "soundMode",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 81
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 84
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 89
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 92
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 4,
+      "subdevice": -1,
+      "function": 93
+    }
+  ]
+}

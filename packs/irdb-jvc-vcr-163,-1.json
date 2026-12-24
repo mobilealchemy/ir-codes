@@ -1,0 +1,44 @@
+{
+  "id": "irdb-jvc-vcr-163,-1",
+  "brand": "JVC",
+  "category": "mediaPlayer",
+  "model": "163, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "jvc",
+      "device": 163,
+      "subdevice": -1,
+      "function": 30
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "jvc",
+      "device": 163,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "phono",
+      "protocolName": "jvc",
+      "device": 163,
+      "subdevice": -1,
+      "function": 60
+    },
+    {
+      "key": "cd",
+      "protocolName": "jvc",
+      "device": 163,
+      "subdevice": -1,
+      "function": 61
+    },
+    {
+      "key": "tape",
+      "protocolName": "jvc",
+      "device": 163,
+      "subdevice": -1,
+      "function": 63
+    }
+  ]
+}

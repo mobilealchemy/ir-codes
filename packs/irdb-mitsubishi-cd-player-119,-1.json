@@ -1,0 +1,149 @@
+{
+  "id": "irdb-mitsubishi-cd-player-119,-1",
+  "brand": "Mitsubishi",
+  "category": "audioReceiver",
+  "model": "119, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 192
+    },
+    {
+      "key": "digit9",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 193
+    },
+    {
+      "key": "play",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 196
+    },
+    {
+      "key": "digit2",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 200
+    },
+    {
+      "key": "digit0",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 201
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 202
+    },
+    {
+      "key": "digit3",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 208
+    },
+    {
+      "key": "stop",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 212
+    },
+    {
+      "key": "repeat",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 215
+    },
+    {
+      "key": "digit4",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 216
+    },
+    {
+      "key": "info",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 219
+    },
+    {
+      "key": "pause",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 220
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 223
+    },
+    {
+      "key": "digit5",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 224
+    },
+    {
+      "key": "digit6",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 232
+    },
+    {
+      "key": "digit7",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 240
+    },
+    {
+      "key": "ok",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 245
+    },
+    {
+      "key": "eject",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 246
+    },
+    {
+      "key": "digit8",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 248
+    },
+    {
+      "key": "menu",
+      "protocolName": "mitsubishi",
+      "device": 119,
+      "subdevice": -1,
+      "function": 254
+    }
+  ]
+}

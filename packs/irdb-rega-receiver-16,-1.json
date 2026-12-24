@@ -1,0 +1,51 @@
+{
+  "id": "irdb-rega-receiver-16,-1",
+  "brand": "Rega",
+  "category": "audioReceiver",
+  "model": "16, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "phono",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "cd",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "tuner",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "mute",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 13
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rc5",
+      "device": 16,
+      "subdevice": -1,
+      "function": 17
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "irdb-magnavox-dvd-player-135,34",
+  "brand": "Magnavox",
+  "category": "mediaPlayer",
+  "model": "135, 34",
+  "version": 1,
+  "codes": [
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 65
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 68
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 69
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 70
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 71
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 72
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 73
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 74
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 75
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 76
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 77
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 78
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 85
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 91
+    },
+    {
+      "key": "fanMode",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 92
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 94
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 96
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 113
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 114
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 115
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 116
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 122
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 123
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 34,
+      "function": 129
+    }
+  ]
+}

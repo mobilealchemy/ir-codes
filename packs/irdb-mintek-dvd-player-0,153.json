@@ -1,0 +1,128 @@
+{
+  "id": "irdb-mintek-dvd-player-0,153",
+  "brand": "Mintek",
+  "category": "mediaPlayer",
+  "model": "0, 153",
+  "version": 1,
+  "codes": [
+    {
+      "key": "exit",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 2
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 8
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 9
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 12
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 13
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 15
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 17
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 18
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 19
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 20
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 21
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 23
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 25
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 27
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 29
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 31
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": 153,
+      "function": 77
+    }
+  ]
+}

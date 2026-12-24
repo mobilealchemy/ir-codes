@@ -1,0 +1,205 @@
+{
+  "id": "irdb-i-o-data-dvd-player-8,230-nec1",
+  "brand": "I-O Data",
+  "category": "mediaPlayer",
+  "model": "8, 230",
+  "version": 1,
+  "codes": [
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 16
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 17
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 18
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 20
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 21
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 22
+    },
+    {
+      "key": "mute",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 25
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 26
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 29
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 30
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 64
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 65
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 66
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 67
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 69
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 70
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 71
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 72
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 73
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 74
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 77
+    },
+    {
+      "key": "volumeUp",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 80
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 81
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 83
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 89
+    },
+    {
+      "key": "home",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 92
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 93
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 8,
+      "subdevice": 230,
+      "function": 94
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "irdb-rca-vcr-15,-1",
+  "brand": "RCA",
+  "category": "mediaPlayer",
+  "model": "15, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "volumeUp",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 46
+    },
+    {
+      "key": "volumeDown",
+      "protocolName": "rca",
+      "device": 15,
+      "subdevice": -1,
+      "function": 47
+    }
+  ]
+}

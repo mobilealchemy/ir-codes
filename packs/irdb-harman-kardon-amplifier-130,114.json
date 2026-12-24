@@ -1,0 +1,30 @@
+{
+  "id": "irdb-harman-kardon-amplifier-130,114",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "130, 114",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOn",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 33
+    },
+    {
+      "key": "tuner",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 34
+    },
+    {
+      "key": "powerOff",
+      "protocolName": "nec",
+      "device": 130,
+      "subdevice": 114,
+      "function": 34
+    }
+  ]
+}

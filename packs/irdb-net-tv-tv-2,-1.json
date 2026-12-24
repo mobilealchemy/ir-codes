@@ -1,0 +1,114 @@
+{
+  "id": "irdb-net-tv-tv-2,-1",
+  "brand": "NET TV",
+  "category": "tv",
+  "model": "2, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "info",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "sleep",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "back",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 8
+    },
+    {
+      "key": "mute",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "power",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 14
+    },
+    {
+      "key": "digit0",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "digit1",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "digit2",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "digit3",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 19
+    },
+    {
+      "key": "digit4",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 20
+    },
+    {
+      "key": "digit5",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 21
+    },
+    {
+      "key": "digit6",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "digit7",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "digit8",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 24
+    },
+    {
+      "key": "digit9",
+      "protocolName": "proton",
+      "device": 2,
+      "subdevice": -1,
+      "function": 25
+    }
+  ]
+}

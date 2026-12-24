@@ -1,0 +1,191 @@
+{
+  "id": "irdb-yamaha-receiver-124,-1-nec1",
+  "brand": "Yamaha",
+  "category": "audioReceiver",
+  "model": "124, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 129
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 130
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 131
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 133
+    },
+    {
+      "key": "rewind",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 134
+    },
+    {
+      "key": "fastForward",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 135
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 148
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 149
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 150
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 151
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 152
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 153
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 154
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 155
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 156
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 157
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 162
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 163
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 170
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 172
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 173
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 178
+    },
+    {
+      "key": "back",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 183
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 184
+    },
+    {
+      "key": "previous",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 185
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 124,
+      "subdevice": -1,
+      "function": 186
+    }
+  ]
+}

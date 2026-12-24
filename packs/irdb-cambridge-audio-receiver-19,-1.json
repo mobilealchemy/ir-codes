@@ -1,0 +1,44 @@
+{
+  "id": "irdb-cambridge-audio-receiver-19,-1",
+  "brand": "Cambridge Audio",
+  "category": "audioReceiver",
+  "model": "19, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "tuner",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "cd",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 2
+    },
+    {
+      "key": "dvd",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "up",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "down",
+      "protocolName": "rc5",
+      "device": 19,
+      "subdevice": -1,
+      "function": 17
+    }
+  ]
+}

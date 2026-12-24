@@ -1,0 +1,30 @@
+{
+  "id": "irdb-denon-dvd-player-6,-1",
+  "brand": "Denon",
+  "category": "mediaPlayer",
+  "model": "6, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "powerOff",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 192
+    },
+    {
+      "key": "pageDown",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 253
+    },
+    {
+      "key": "pageUp",
+      "protocolName": "denon",
+      "device": 6,
+      "subdevice": -1,
+      "function": 254
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "irdb-harman-kardon-cd-player-131,74-nec2",
+  "brand": "Harman Kardon",
+  "category": "audioReceiver",
+  "model": "131, 74",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 3
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 7
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 11
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 17
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 18
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 20
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 21
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 24
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 25
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 26
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 27
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 28
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 29
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 30
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 131,
+      "subdevice": 74,
+      "function": 31
+    }
+  ]
+}

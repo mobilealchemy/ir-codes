@@ -1,0 +1,128 @@
+{
+  "id": "irdb-nad-cd-player-135,124",
+  "brand": "NAD",
+  "category": "audioReceiver",
+  "model": "135, 124",
+  "version": 1,
+  "codes": [
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 1
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 2
+    },
+    {
+      "key": "shuffle",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 3
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 10
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 12
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 13
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 14
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 15
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 16
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 17
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 18
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 19
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 21
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 22
+    },
+    {
+      "key": "next",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 23
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 72
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 135,
+      "subdevice": 124,
+      "function": 74
+    }
+  ]
+}

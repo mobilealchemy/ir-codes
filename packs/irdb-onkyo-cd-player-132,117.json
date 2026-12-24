@@ -1,0 +1,100 @@
+{
+  "id": "irdb-onkyo-cd-player-132,117",
+  "brand": "Onkyo",
+  "category": "audioReceiver",
+  "model": "132, 117",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 0
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 1
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 2
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 3
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 4
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 5
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 6
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 7
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 8
+    },
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 9
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 13
+    },
+    {
+      "key": "info",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 15
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 132,
+      "subdevice": 117,
+      "function": 25
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "irdb-dk-digital-dvd-player-0,-1",
+  "brand": "DK Digital",
+  "category": "mediaPlayer",
+  "model": "0, -1",
+  "version": 1,
+  "codes": [
+    {
+      "key": "digit0",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 0
+    },
+    {
+      "key": "up",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 1
+    },
+    {
+      "key": "audioTrack",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 3
+    },
+    {
+      "key": "stop",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 4
+    },
+    {
+      "key": "pause",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 7
+    },
+    {
+      "key": "down",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 9
+    },
+    {
+      "key": "settings",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 11
+    },
+    {
+      "key": "aspectRatio",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 16
+    },
+    {
+      "key": "right",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 17
+    },
+    {
+      "key": "power",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 18
+    },
+    {
+      "key": "eject",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 22
+    },
+    {
+      "key": "play",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 23
+    },
+    {
+      "key": "left",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 25
+    },
+    {
+      "key": "subtitle",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 29
+    },
+    {
+      "key": "menu",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 31
+    },
+    {
+      "key": "ok",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 64
+    },
+    {
+      "key": "digit1",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 65
+    },
+    {
+      "key": "digit4",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 66
+    },
+    {
+      "key": "digit7",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 67
+    },
+    {
+      "key": "digit3",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 69
+    },
+    {
+      "key": "digit6",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 70
+    },
+    {
+      "key": "digit9",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 71
+    },
+    {
+      "key": "repeat",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 74
+    },
+    {
+      "key": "digit2",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 77
+    },
+    {
+      "key": "digit5",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 78
+    },
+    {
+      "key": "digit8",
+      "protocolName": "nec",
+      "device": 0,
+      "subdevice": -1,
+      "function": 79
+    }
+  ]
+}
