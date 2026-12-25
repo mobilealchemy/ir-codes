@@ -2331,8 +2331,19 @@
    "votes": 1,
    "status": "open",
    "createdAt": "2026-12-25"
+  },
+  {
+   "id": "req-213",
+   "category": "tv",
+   "brand": "Westinghouse",
+   "model": "DWM55F1Y1",
+   "region": "",
+   "notes": "A Spanish sign-off and no region; a Spanish reply. App 2.5, iOS 27.2.1, an iPhone with no IR emitter, so an IR bridge is needed. Sender address not recorded.\n\nWHAT IT IS. A 55-inch TV with no Wi-Fi and no apps, so infrared is the only way to control it.\n\nCHANGED (cloud): three new sets under Westinghouse, by TV model. Picking the brand loads the one listed for this TV.\n\nREPLY (es): that a bridge is needed, how to add the TV, and what to try if a button does nothing.\n\nUNVERIFIED: not tried on a Westinghouse TV.",
+   "votes": 1,
+   "status": "done",
+   "createdAt": "2026-12-25"
   }
  ],
- "totalCount": 212,
- "updatedAt": "2026-12-24T21:41:50Z"
+ "totalCount": 213,
+ "updatedAt": "2026-12-25T03:03:12Z"
 }

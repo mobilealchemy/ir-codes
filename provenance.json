@@ -1,5 +1,5 @@
 {
- "sources": {"flipper-irdb": "https://github.com/Lucaslhm/Flipper-IRDB.git", "irext-database": "https://github.com/irext/database", "smartir": "https://github.com/smartHomeHub/SmartIR.git"},
+ "sources": {"flipper-irdb": "https://github.com/Lucaslhm/Flipper-IRDB.git", "irext-database": "https://github.com/irext/database", "jp1-deviceupgrades": "https://github.com/hifiremote/deviceupgrades", "smartir": "https://github.com/smartHomeHub/SmartIR.git"},
  "packs": {
   "flip-akires-hb-150rt": {"commit": "677dcea60a8bcfb4071062bbb6bf518768505628", "source": "flipper-irdb"},
   "flip-amazon-firetv-evg487": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
@@ -206,6 +206,7 @@
   "flip-vornado-143": {"commit": "677dcea60a8bcfb4071062bbb6bf518768505628", "source": "flipper-irdb"},
   "flip-wen-3417": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-westinghouse-rmt-13": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
+  "flip-westinghouse-tv-03": {"commit": "674dca7d85f23022fa4102649c94d63b2f1f6a9d", "source": "jp1-deviceupgrades"},
   "flip-wewatch-v10-projector": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-xfinity-rng-dcx": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
   "flip-xiaomi-mibox1": {"commit": "d126fb1b6f1e114c52b4a8c19839ea65e3a9c24d", "source": "flipper-irdb"},
